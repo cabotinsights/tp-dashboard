@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:34:34.735Z",
-  "as_of_date": "2026-11-29",
+  "generated_at": "2026-11-30T12:59:34.627Z",
+  "as_of_date": "2026-11-30",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,12 +61367,166 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 150.2,
-        "atl": 179.3,
-        "tsb": -31.9,
+        "ctl": 148.6,
+        "atl": 165.3,
+        "tsb": -29,
         "status": "Exhausted (overreaching risk)"
       },
       "this_week": {
+        "start": "2026-11-30",
+        "end": "2026-12-06",
+        "sessions_planned": 12,
+        "sessions_completed": 0,
+        "sessions_missed": 0,
+        "sessions_due_to_date": 0,
+        "sessions_still_to_come": 12,
+        "sessions_planned_today": 3,
+        "compliance_pct": 100,
+        "on_pace": true,
+        "total_tss": 0,
+        "total_hours": 0,
+        "by_sport": {
+          "Bike": {
+            "hours": 0,
+            "tss": 0
+          },
+          "Run": {
+            "hours": 0,
+            "tss": 0
+          },
+          "Swim": {
+            "hours": 0,
+            "tss": 0
+          },
+          "Other": {
+            "hours": 0,
+            "tss": 0
+          }
+        },
+        "sessions": [
+          {
+            "date": "2026-11-30",
+            "title": "Race week (1)",
+            "sport": "Other",
+            "duration_hours": null,
+            "tss": null,
+            "tss_planned": null,
+            "distance_km": null,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-11-30",
+            "title": "Recovery: Easy Ride (optional)",
+            "sport": "Bike",
+            "duration_hours": 0.5,
+            "tss": null,
+            "tss_planned": 12.19,
+            "distance_km": null,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-11-30",
+            "title": "Swim | 3x 20min | straight swim",
+            "sport": "Swim",
+            "duration_hours": 1.15,
+            "tss": null,
+            "tss_planned": 68.98,
+            "distance_km": 3.04,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-01",
+            "title": "56-60min | 8x 15s Sprints",
+            "sport": "Run",
+            "duration_hours": 1,
+            "tss": null,
+            "tss_planned": 49.98,
+            "distance_km": 11.95,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-01",
+            "title": "Swim | 6 x 150 | Speed Set 2.1.1",
+            "sport": "Swim",
+            "duration_hours": null,
+            "tss": null,
+            "tss_planned": null,
+            "distance_km": 2,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-02",
+            "title": "Swim | 16/12/18/4 x 50 + 800 PB&PD| Intervals",
+            "sport": "Swim",
+            "duration_hours": null,
+            "tss": null,
+            "tss_planned": null,
+            "distance_km": 4,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-03",
+            "title": "High carb day - no fiber",
+            "sport": "Other",
+            "duration_hours": null,
+            "tss": null,
+            "tss_planned": null,
+            "distance_km": null,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-03",
+            "title": "3x 12min @ 78-84%| FTP",
+            "sport": "Bike",
+            "duration_hours": 1.5333333333333334,
+            "tss": null,
+            "tss_planned": 74.97,
+            "distance_km": null,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-03",
+            "title": "ROB | 20' Easy | Pace",
+            "sport": "Run",
+            "duration_hours": 0.3333333333333333,
+            "tss": null,
+            "tss_planned": 25.96,
+            "distance_km": 4.11,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-04",
+            "title": "Swim race Prep",
+            "sport": "Swim",
+            "duration_hours": 0.4166666666666667,
+            "tss": null,
+            "tss_planned": 22.97,
+            "distance_km": 1.5,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-04",
+            "title": "Pre-race 2's with 30:30",
+            "sport": "Bike",
+            "duration_hours": 1.1166666666666667,
+            "tss": null,
+            "tss_planned": 58.2,
+            "distance_km": null,
+            "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-06",
+            "title": "Open Water Swimming",
+            "sport": "Swim",
+            "duration_hours": 0.8333333333333334,
+            "tss": null,
+            "tss_planned": 66,
+            "distance_km": null,
+            "_status": "upcoming"
+          }
+        ]
+      },
+      "last_week": {
         "start": "2026-11-23",
         "end": "2026-11-29",
         "sessions_planned": 13,
@@ -61380,7 +61534,7 @@
         "sessions_missed": 2,
         "sessions_due_to_date": 13,
         "sessions_still_to_come": 0,
-        "sessions_planned_today": 2,
+        "sessions_planned_today": 0,
         "compliance_pct": 85,
         "on_pace": false,
         "total_tss": 1050.46,
@@ -61536,270 +61690,107 @@
           }
         ]
       },
-      "last_week": {
-        "start": "2026-11-16",
-        "end": "2026-11-22",
-        "sessions_planned": 12,
-        "sessions_completed": 12,
-        "sessions_missed": 0,
-        "sessions_due_to_date": 12,
-        "sessions_still_to_come": 0,
-        "sessions_planned_today": 0,
-        "compliance_pct": 100,
-        "on_pace": true,
-        "total_tss": 1428.81,
-        "total_hours": 17.33,
-        "by_sport": {
-          "Bike": {
-            "hours": 7.65,
-            "tss": 515.03
-          },
-          "Run": {
-            "hours": 5.13,
-            "tss": 525.58
-          },
-          "Swim": {
-            "hours": 3.38,
-            "tss": 347.88
-          },
-          "Other": {
-            "hours": 1.17,
-            "tss": 40.32
-          }
-        },
-        "sessions": [
-          {
-            "date": "2026-11-16",
-            "title": "Sauna",
-            "sport": "Other",
-            "duration_hours": 0.576438844203949,
-            "tss": 20.06,
-            "tss_planned": null,
-            "distance_km": null,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-16",
-            "title": "Recovery: Easy Ride (Level 2, Level 3)",
-            "sport": "Bike",
-            "duration_hours": 1,
-            "tss": 30.59,
-            "tss_planned": 24.59,
-            "distance_km": null,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-17",
-            "title": "Swim | 3x 15min | straight swim",
-            "sport": "Swim",
-            "duration_hours": 0.7850083335240682,
-            "tss": 73.13,
-            "tss_planned": 58.48,
-            "distance_km": 2.4,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-18",
-            "title": "BIKE - Big gear | FTP",
-            "sport": "Bike",
-            "duration_hours": 2.1167750358581543,
-            "tss": 157.27,
-            "tss_planned": 140.04,
-            "distance_km": 67.19,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-19",
-            "title": "Run | 1h25 Easy | Pace",
-            "sport": "Run",
-            "duration_hours": 1.3001667261123657,
-            "tss": 92.79,
-            "tss_planned": 96.31,
-            "distance_km": 15.1,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-19",
-            "title": "40x 100m PB + P",
-            "sport": "Swim",
-            "duration_hours": 1.2288583342234294,
-            "tss": 138.15,
-            "tss_planned": 56.47,
-            "distance_km": 4,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-20",
-            "title": "400-100-400m",
-            "sport": "Swim",
-            "duration_hours": 0.7623027775022718,
-            "tss": 87.65,
-            "tss_planned": 100,
-            "distance_km": 2.5,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-21",
-            "title": "Endurance 4h30| FTP",
-            "sport": "Bike",
-            "duration_hours": 4.534691333770752,
-            "tss": 327.17,
-            "tss_planned": 239.55,
-            "distance_km": 131.02,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-21",
-            "title": "ROB: 1h15min Easy",
-            "sport": "Run",
-            "duration_hours": 1.2834194898605347,
-            "tss": 137.07,
-            "tss_planned": 74.98,
-            "distance_km": 15.1,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-21",
-            "title": "Sauna",
-            "sport": "Other",
-            "duration_hours": 0.5919416546821594,
-            "tss": 20.26,
-            "tss_planned": null,
-            "distance_km": null,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-22",
-            "title": "Open water - Group Swim",
-            "sport": "Swim",
-            "duration_hours": 0.6003722548484802,
-            "tss": 48.95,
-            "tss_planned": null,
-            "distance_km": 1.76,
-            "_status": "done"
-          },
-          {
-            "date": "2026-11-22",
-            "title": "2h30 easy",
-            "sport": "Run",
-            "duration_hours": 2.550950050354004,
-            "tss": 295.72,
-            "tss_planned": 174.98,
-            "distance_km": 30.79,
-            "_status": "done"
-          }
-        ]
-      },
-      "completed_sessions": [
+      "completed_sessions": [],
+      "missed_sessions": [],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
-          "date": "2026-11-23",
-          "title": "Swim | 4x 15min | straight swim",
-          "sport": "Swim",
-          "duration_hours": 0.9895944425794814,
-          "distance_km": 3,
-          "tss": 89.87
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Threshold | 3km, 2x 2km 3x 1km | Pace",
-          "sport": "Run",
-          "duration_hours": 1.3835471868515015,
-          "distance_km": 16.19,
-          "tss": 147.79
-        },
-        {
-          "date": "2026-11-24",
-          "title": "Hot yoga",
-          "sport": "Other",
-          "duration_hours": 0.9027416706085205,
-          "distance_km": null,
-          "tss": 33.63
-        },
-        {
-          "date": "2026-11-25",
-          "title": "BIKE - Big gear | FTP",
-          "sport": "Bike",
-          "duration_hours": 1.8336305618286133,
-          "distance_km": null,
-          "tss": 119.45
-        },
-        {
-          "date": "2026-11-26",
-          "title": "40x 100m",
-          "sport": "Swim",
-          "duration_hours": 1.5341333283318415,
-          "distance_km": 5,
-          "tss": 173.13
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Sauna after physio",
-          "sport": "Other",
-          "duration_hours": 0.5125472545623779,
-          "distance_km": null,
-          "tss": 19.89
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Open Water Swimming",
-          "sport": "Swim",
-          "duration_hours": 0.8571916222572327,
-          "distance_km": 2.72,
-          "tss": 89.27
-        },
-        {
-          "date": "2026-11-28",
-          "title": "Endurance 3h30 w/ 30min Fast Finish | FTP",
-          "sport": "Bike",
-          "duration_hours": 3.333552837371826,
-          "distance_km": 109.84,
-          "tss": 171.11
-        },
-        {
-          "date": "2026-11-28",
-          "title": "ROB | 30' Easy | Pace",
-          "sport": "Run",
-          "duration_hours": 0.4711555540561676,
-          "distance_km": 5.16,
-          "tss": 41.91
-        },
-        {
-          "date": "2026-11-29",
-          "title": "Open Water Swimming",
-          "sport": "Swim",
-          "duration_hours": 0.656238853931427,
-          "distance_km": 1.83,
-          "tss": 46.13
-        },
-        {
-          "date": "2026-11-29",
-          "title": "Run |1h30 Easy | Pace",
-          "sport": "Run",
-          "duration_hours": 1.285836100578308,
-          "distance_km": 14.01,
-          "tss": 118.28
-        }
-      ],
-      "missed_sessions": [
-        {
-          "date": "2026-11-23",
-          "title": "Wk 2",
+          "date": "2026-11-30",
+          "title": "Race week (1)",
           "sport": "Other",
           "duration_hours": null,
           "distance_km": null,
           "tss_planned": null
         },
         {
-          "date": "2026-11-26",
-          "title": "Run | 1h15 | Pace",
+          "date": "2026-11-30",
+          "title": "Recovery: Easy Ride (optional)",
+          "sport": "Bike",
+          "duration_hours": 0.5,
+          "distance_km": null,
+          "tss_planned": 12.19
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Swim | 3x 20min | straight swim",
+          "sport": "Swim",
+          "duration_hours": 1.15,
+          "distance_km": 3.04,
+          "tss_planned": 68.98
+        },
+        {
+          "date": "2026-12-01",
+          "title": "56-60min | 8x 15s Sprints",
           "sport": "Run",
-          "duration_hours": 1.25,
-          "distance_km": 13.97,
-          "tss_planned": 82.56
+          "duration_hours": 1,
+          "distance_km": 11.95,
+          "tss_planned": 49.98
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Swim | 6 x 150 | Speed Set 2.1.1",
+          "sport": "Swim",
+          "duration_hours": null,
+          "distance_km": 2,
+          "tss_planned": null
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Swim | 16/12/18/4 x 50 + 800 PB&PD| Intervals",
+          "sport": "Swim",
+          "duration_hours": null,
+          "distance_km": 4,
+          "tss_planned": null
+        },
+        {
+          "date": "2026-12-03",
+          "title": "High carb day - no fiber",
+          "sport": "Other",
+          "duration_hours": null,
+          "distance_km": null,
+          "tss_planned": null
+        },
+        {
+          "date": "2026-12-03",
+          "title": "3x 12min @ 78-84%| FTP",
+          "sport": "Bike",
+          "duration_hours": 1.5333333333333334,
+          "distance_km": null,
+          "tss_planned": 74.97
+        },
+        {
+          "date": "2026-12-03",
+          "title": "ROB | 20' Easy | Pace",
+          "sport": "Run",
+          "duration_hours": 0.3333333333333333,
+          "distance_km": 4.11,
+          "tss_planned": 25.96
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Swim race Prep",
+          "sport": "Swim",
+          "duration_hours": 0.4166666666666667,
+          "distance_km": 1.5,
+          "tss_planned": 22.97
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Pre-race 2's with 30:30",
+          "sport": "Bike",
+          "duration_hours": 1.1166666666666667,
+          "distance_km": null,
+          "tss_planned": 58.2
+        },
+        {
+          "date": "2026-12-06",
+          "title": "Open Water Swimming",
+          "sport": "Swim",
+          "duration_hours": 0.8333333333333334,
+          "distance_km": null,
+          "tss_planned": 66
         }
       ],
-      "planned_sessions": [],
-      "upcoming_sessions": [],
       "next_event": {
         "id": 37280222,
         "name": "Muscat IM",
@@ -61807,7 +61798,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 6
+        "days_out": 5
       },
       "focus_event": {
         "id": 37280222,
@@ -61816,7 +61807,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 6
+        "days_out": 5
       },
       "peaks": {
         "bike_20min_power": {
@@ -62072,12 +62063,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-06",
-          "ctl": 101.5,
-          "atl": 72.6,
-          "tsb": 19.3
-        },
         {
           "date": "2026-09-07",
           "ctl": 100.2,
@@ -62581,15 +62566,15 @@
           "ctl": 150.2,
           "atl": 179.3,
           "tsb": -31.9
+        },
+        {
+          "date": "2026-11-30",
+          "ctl": 148.6,
+          "atl": 165.3,
+          "tsb": -29
         }
       ],
       "weekly_trend": [
-        {
-          "week_start": "2026-11-16",
-          "tss": 1429,
-          "hours": 17.33,
-          "ctl_end": 150.1
-        },
         {
           "week_start": "2026-11-23",
           "tss": 1050,
@@ -62600,20 +62585,16 @@
           "week_start": "2026-11-30",
           "tss": 0,
           "hours": 0,
-          "ctl_end": 150.2
+          "ctl_end": 148.6
+        },
+        {
+          "week_start": "2026-12-07",
+          "tss": 0,
+          "hours": 0,
+          "ctl_end": null
         }
       ],
       "recovery": [
-        {
-          "date": "2026-10-30",
-          "sleep_hours": 7.45,
-          "deep": 1.75,
-          "light": 4.61,
-          "rem": 0.51,
-          "awake": 0.5799997,
-          "hrv": 57,
-          "resting_hr": 53
-        },
         {
           "date": "2026-10-31",
           "sleep_hours": 7.03,
@@ -62913,6 +62894,16 @@
           "awake": 0.25,
           "hrv": 75,
           "resting_hr": 49
+        },
+        {
+          "date": "2026-11-30",
+          "sleep_hours": 8.8,
+          "deep": 1.18,
+          "light": 4.58,
+          "rem": 2.88,
+          "awake": 0.16000032,
+          "hrv": 63,
+          "resting_hr": 51
         }
       ],
       "flags": [],
@@ -62990,177 +62981,6 @@
         ]
       },
       "sessions_by_week": {
-        "2026-11-16": [
-          {
-            "id": "3643376734",
-            "date": "2026-11-16",
-            "title": "Sauna",
-            "sport": null,
-            "duration_hours": 0.576438844203949,
-            "tss_planned": null,
-            "tss_actual": 20.06,
-            "status": "completed",
-            "distance_km": null,
-            "description": "",
-            "comments": []
-          },
-          {
-            "id": "4056123900",
-            "date": "2026-11-16",
-            "title": "Recovery: Easy Ride (Level 2, Level 3)",
-            "sport": "Bike",
-            "duration_hours": 1,
-            "tss_planned": 24.59,
-            "tss_actual": 30.59,
-            "status": "completed",
-            "distance_km": null,
-            "description": "1H @ 45-55% FTP.\n\nPURPOSE: Allow for adaptations from previously challenging workouts, whilst maintaining rhythm of training without adding any further stress to the body. Also helps to circulate oxygenated blood around the body and remove any metabolic waste products that may be lingering in the muscles from these previous workouts, since lactate is combusted as a fuel in the aerobic energy process better at a lower power output than it is when completely resting.",
-            "comments": []
-          },
-          {
-            "id": "4056122417",
-            "date": "2026-11-17",
-            "title": "Swim | 3x 15min | straight swim",
-            "sport": "Swim",
-            "duration_hours": 0.7850083335240682,
-            "tss_planned": 58.48,
-            "tss_actual": 73.13,
-            "status": "completed",
-            "distance_km": 2.4,
-            "description": "MS:\n3x 15min\nPB only -\nDone at a steady pace.",
-            "comments": []
-          },
-          {
-            "id": "4056122158",
-            "date": "2026-11-18",
-            "title": "BIKE - Big gear | FTP",
-            "sport": "Bike",
-            "duration_hours": 2.1167750358581543,
-            "tss_planned": 140.04,
-            "tss_actual": 157.27,
-            "status": "completed",
-            "distance_km": 67.19,
-            "description": "Please follow the workout details, with prescribed zones (and power targets if required) outlined below.\n\nTEMPO // OVERGEAR!\n\n25 minutes easy to loosen up @ 80 + RPMs\n\nMainset:\n\n3x\n\n2 x 5 minutes @ 320 watts @55-60 RPM,, 2 min easy btw\n\n10 Minute gradual Ramp @ 260-280 watts, Sweet spot cadence - start low and build the cadence to 90\n\n3 min easy\n\nRide the duration easy to cool down!",
-            "comments": []
-          },
-          {
-            "id": "4057776958",
-            "date": "2026-11-19",
-            "title": "Run | 1h25 Easy | Pace",
-            "sport": "Run",
-            "duration_hours": 1.3001667261123657,
-            "tss_planned": 96.31,
-            "tss_actual": 92.79,
-            "status": "completed",
-            "distance_km": 15.1,
-            "description": "Run:\n\n1h25 min Very Easy",
-            "comments": [
-              {
-                "text": "Fueled well before. Felt good first 30 mins and then from 40 mins it just dragged on. Legs were really feeling it from 45 mins on. HR was completely fine.",
-                "author": "Stephen Bates",
-                "author_role": "athlete",
-                "created_at": "2026-11-19T14:35:51Z"
-              },
-              {
-                "text": "weekend fatigue",
-                "author": "De Bruin Train",
-                "author_role": "coach",
-                "created_at": "2026-11-20T10:34:29Z"
-              }
-            ]
-          },
-          {
-            "id": "4056122929",
-            "date": "2026-11-19",
-            "title": "40x 100m PB + P",
-            "sport": "Swim",
-            "duration_hours": 1.2288583342234294,
-            "tss_planned": 56.47,
-            "tss_actual": 138.15,
-            "status": "completed",
-            "distance_km": 4,
-            "description": "MS:\n40x 100m - paddles & PB\n(5-10s rest between)",
-            "comments": []
-          },
-          {
-            "id": "4056122470",
-            "date": "2026-11-20",
-            "title": "400-100-400m",
-            "sport": "Swim",
-            "duration_hours": 0.7623027775022718,
-            "tss_planned": 100,
-            "tss_actual": 87.65,
-            "status": "completed",
-            "distance_km": 2.5,
-            "description": "500m easy warm up\n4x100m (15 sprint / 85 easy) r15''\n100m easy\n400m (300 med + 100 mad)\n300m (200 med + 100 mad)\n200m (100 med + 100 mad)\n100 mad\n100 mad\n200m (100 mad + 100 med)\n300m (100 mad + 200 med)\n400m (100 mad + 300 med) rest is 20's for all (pb optional)\n1000m pb & P easy cool down",
-            "comments": []
-          },
-          {
-            "id": "4056122050",
-            "date": "2026-11-21",
-            "title": "Endurance 4h30| FTP",
-            "sport": "Bike",
-            "duration_hours": 4.534691333770752,
-            "tss_planned": 239.55,
-            "tss_actual": 327.17,
-            "status": "completed",
-            "distance_km": 131.02,
-            "description": "Please follow the workout details, with prescribed zones (and power targets if required) outlined below.\n\nBike:\n4h30 easy – conversational pace.\nDo not go too hard in this; the key is time in the saddle.",
-            "comments": []
-          },
-          {
-            "id": "4056122049",
-            "date": "2026-11-21",
-            "title": "ROB: 1h15min Easy",
-            "sport": "Run",
-            "duration_hours": 1.2834194898605347,
-            "tss_planned": 74.98,
-            "tss_actual": 137.07,
-            "status": "completed",
-            "distance_km": 15.1,
-            "description": "1h15 run of bike easy...focus on good form and higher cadence.",
-            "comments": []
-          },
-          {
-            "id": "4069833354",
-            "date": "2026-11-21",
-            "title": "Sauna",
-            "sport": null,
-            "duration_hours": 0.5919416546821594,
-            "tss_planned": null,
-            "tss_actual": 20.26,
-            "status": "completed",
-            "distance_km": null,
-            "description": "",
-            "comments": []
-          },
-          {
-            "id": "4056122001",
-            "date": "2026-11-22",
-            "title": "Open water - Group Swim",
-            "sport": "Swim",
-            "duration_hours": 0.6003722548484802,
-            "tss_planned": null,
-            "tss_actual": 48.95,
-            "status": "completed",
-            "distance_km": 1.76,
-            "description": "",
-            "comments": []
-          },
-          {
-            "id": "4056122002",
-            "date": "2026-11-22",
-            "title": "2h30 easy",
-            "sport": "Run",
-            "duration_hours": 2.550950050354004,
-            "tss_planned": 174.98,
-            "tss_actual": 295.72,
-            "status": "completed",
-            "distance_km": 30.79,
-            "description": "Run:\n\n2h30 Easy,",
-            "comments": []
-          }
-        ],
         "2026-11-23": [
           {
             "id": "3643376621",
@@ -63502,6 +63322,112 @@
             "description": "",
             "comments": []
           }
+        ],
+        "2026-12-07": [
+          {
+            "id": "3643376188",
+            "date": "2026-12-07",
+            "title": "Active recovery week",
+            "sport": null,
+            "duration_hours": null,
+            "tss_planned": null,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          },
+          {
+            "id": "4081616058",
+            "date": "2026-12-07",
+            "title": "Recovery: Easy Ride (Level 1, Level 2, Level 3)",
+            "sport": "Bike",
+            "duration_hours": 0.5,
+            "tss_planned": 12.19,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "30M @ 45-55% FTP.\n\nPURPOSE: Allow for adaptations from previously challenging workouts, whilst maintaining rhythm of training without adding any further stress to the body. Also helps to circulate oxygenated blood around the body and remove any metabolic waste products that may be lingering in the muscles from these previous workouts, since lactate is combusted as a fuel in the aerobic energy process better at a lower power output than it is when completely resting.",
+            "comments": []
+          },
+          {
+            "id": "4081616844",
+            "date": "2026-12-08",
+            "title": "Recovery | 4x 100-300-200-100m-50m | Z2",
+            "sport": "Swim",
+            "duration_hours": 0.5833333333333334,
+            "tss_planned": 37.2,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 1.5,
+            "description": "Warm Up\n--------------------------------------\n4x 100 easy\n--------------------------------------\n1x 300m Pull buoy - rest 30's\n2x 200m Easy PB + P- rest 20's\n3x 100m Easy rest 15's\n---------------------------------------\n2x 50m\ncool down",
+            "comments": []
+          },
+          {
+            "id": "4081617053",
+            "date": "2026-12-09",
+            "title": "Run | 30min Easy | Recovery",
+            "sport": "Run",
+            "duration_hours": 0.5,
+            "tss_planned": 33.12,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 5.66,
+            "description": "Run:\n\n30 min E",
+            "comments": []
+          },
+          {
+            "id": "4081616426",
+            "date": "2026-12-10",
+            "title": "REST DAY",
+            "sport": null,
+            "duration_hours": null,
+            "tss_planned": null,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "Try and get some extra sleep. Keep routine of waking up. Use recovery methods to enhance recovery.",
+            "comments": []
+          },
+          {
+            "id": "4081617425",
+            "date": "2026-12-11",
+            "title": "Open Water Swimming",
+            "sport": "Swim",
+            "duration_hours": 0.8333333333333334,
+            "tss_planned": 66,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          },
+          {
+            "id": "4081617708",
+            "date": "2026-12-12",
+            "title": "REST DAY",
+            "sport": null,
+            "duration_hours": null,
+            "tss_planned": null,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "Try and get some extra sleep. Keep routine of waking up. Use recovery methods to enhance recovery.",
+            "comments": []
+          },
+          {
+            "id": "4081617749",
+            "date": "2026-12-13",
+            "title": "REST DAY",
+            "sport": null,
+            "duration_hours": null,
+            "tss_planned": null,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "Try and get some extra sleep. Keep routine of waking up. Use recovery methods to enhance recovery.",
+            "comments": []
+          }
         ]
       },
       "bike_records": {
@@ -63510,16 +63436,16 @@
           "date": "2026-10-30"
         },
         "longest_ride": {
-          "value": 131,
-          "date": "2026-11-21"
+          "value": 110,
+          "date": "2026-11-28"
         }
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 85,
+      "compliance_pct": 100,
       "weekly_tss_trend": [
-        1428.81,
         1050.46,
+        0,
         0
       ]
     }
@@ -64723,6 +64649,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-11-29T11:34:34.752Z"
+    "checked_at": "2026-11-30T12:59:34.641Z"
   }
 }
