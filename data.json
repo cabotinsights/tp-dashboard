@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T12:59:34.627Z",
-  "as_of_date": "2026-11-30",
+  "generated_at": "2026-12-01T04:40:04.244Z",
+  "as_of_date": "2026-12-01",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,22 +61367,22 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 148.6,
-        "atl": 165.3,
-        "tsb": -29,
-        "status": "Exhausted (overreaching risk)"
+        "ctl": 144.4,
+        "atl": 138.9,
+        "tsb": -7,
+        "status": "Tired (absorbing training)"
       },
       "this_week": {
         "start": "2026-11-30",
         "end": "2026-12-06",
         "sessions_planned": 12,
         "sessions_completed": 0,
-        "sessions_missed": 0,
-        "sessions_due_to_date": 0,
-        "sessions_still_to_come": 12,
-        "sessions_planned_today": 3,
-        "compliance_pct": 100,
-        "on_pace": true,
+        "sessions_missed": 3,
+        "sessions_due_to_date": 3,
+        "sessions_still_to_come": 9,
+        "sessions_planned_today": 2,
+        "compliance_pct": 0,
+        "on_pace": false,
         "total_tss": 0,
         "total_hours": 0,
         "by_sport": {
@@ -61412,7 +61412,7 @@
             "tss": null,
             "tss_planned": null,
             "distance_km": null,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-11-30",
@@ -61422,7 +61422,7 @@
             "tss": null,
             "tss_planned": 12.19,
             "distance_km": null,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-11-30",
@@ -61432,7 +61432,7 @@
             "tss": null,
             "tss_planned": 68.98,
             "distance_km": 3.04,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-12-01",
@@ -61691,9 +61691,7 @@
         ]
       },
       "completed_sessions": [],
-      "missed_sessions": [],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+      "missed_sessions": [
         {
           "date": "2026-11-30",
           "title": "Race week (1)",
@@ -61717,7 +61715,10 @@
           "duration_hours": 1.15,
           "distance_km": 3.04,
           "tss_planned": 68.98
-        },
+        }
+      ],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
           "date": "2026-12-01",
           "title": "56-60min | 8x 15s Sprints",
@@ -61798,7 +61799,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 5
+        "days_out": 4
       },
       "focus_event": {
         "id": 37280222,
@@ -61807,7 +61808,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 5
+        "days_out": 4
       },
       "peaks": {
         "bike_20min_power": {
@@ -62063,12 +62064,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-07",
-          "ctl": 100.2,
-          "atl": 68.6,
-          "tsb": 28.9
-        },
         {
           "date": "2026-09-08",
           "ctl": 101.5,
@@ -62569,9 +62564,15 @@
         },
         {
           "date": "2026-11-30",
-          "ctl": 148.6,
-          "atl": 165.3,
+          "ctl": 146.7,
+          "atl": 153.7,
           "tsb": -29
+        },
+        {
+          "date": "2026-12-01",
+          "ctl": 144.4,
+          "atl": 138.9,
+          "tsb": -7
         }
       ],
       "weekly_trend": [
@@ -62585,7 +62586,7 @@
           "week_start": "2026-11-30",
           "tss": 0,
           "hours": 0,
-          "ctl_end": 148.6
+          "ctl_end": 144.4
         },
         {
           "week_start": "2026-12-07",
@@ -62595,16 +62596,6 @@
         }
       ],
       "recovery": [
-        {
-          "date": "2026-10-31",
-          "sleep_hours": 7.03,
-          "deep": 0.81,
-          "light": 4.56,
-          "rem": 1.41,
-          "awake": 0.25000036,
-          "hrv": 54,
-          "resting_hr": 55
-        },
         {
           "date": "2026-11-01",
           "sleep_hours": 7.32,
@@ -62904,6 +62895,16 @@
           "awake": 0.16000032,
           "hrv": 63,
           "resting_hr": 51
+        },
+        {
+          "date": "2026-12-01",
+          "sleep_hours": 8.43,
+          "deep": 1.78,
+          "light": 4.45,
+          "rem": 2,
+          "awake": 0.20000076,
+          "hrv": 71,
+          "resting_hr": 48
         }
       ],
       "flags": [],
@@ -63442,7 +63443,7 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 100,
+      "compliance_pct": 0,
       "weekly_tss_trend": [
         1050.46,
         0,
@@ -64649,6 +64650,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-11-30T12:59:34.641Z"
+    "checked_at": "2026-12-01T04:40:04.258Z"
   }
 }
