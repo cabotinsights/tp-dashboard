@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:40:04.244Z",
+  "generated_at": "2026-12-01T20:30:15.249Z",
   "as_of_date": "2026-12-01",
   "me": "stephen-bates",
   "athletes": {
@@ -61367,28 +61367,28 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 144.4,
-        "atl": 138.9,
+        "ctl": 144.7,
+        "atl": 141,
         "tsb": -7,
         "status": "Tired (absorbing training)"
       },
       "this_week": {
         "start": "2026-11-30",
         "end": "2026-12-06",
-        "sessions_planned": 12,
-        "sessions_completed": 0,
+        "sessions_planned": 14,
+        "sessions_completed": 2,
         "sessions_missed": 3,
-        "sessions_due_to_date": 3,
+        "sessions_due_to_date": 5,
         "sessions_still_to_come": 9,
-        "sessions_planned_today": 2,
-        "compliance_pct": 0,
+        "sessions_planned_today": 4,
+        "compliance_pct": 40,
         "on_pace": false,
-        "total_tss": 0,
-        "total_hours": 0,
+        "total_tss": 65.06,
+        "total_hours": 1.49,
         "by_sport": {
           "Bike": {
-            "hours": 0,
-            "tss": 0
+            "hours": 1,
+            "tss": 44.93
           },
           "Run": {
             "hours": 0,
@@ -61399,8 +61399,8 @@
             "tss": 0
           },
           "Other": {
-            "hours": 0,
-            "tss": 0
+            "hours": 0.49,
+            "tss": 20.13
           }
         },
         "sessions": [
@@ -61453,6 +61453,26 @@
             "tss_planned": null,
             "distance_km": 2,
             "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-01",
+            "title": "Indoor Cycling",
+            "sport": "Bike",
+            "duration_hours": 1.001288890838623,
+            "tss": 44.93,
+            "tss_planned": null,
+            "distance_km": null,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-01",
+            "title": "Sauna after massage",
+            "sport": "Other",
+            "duration_hours": 0.4918805658817291,
+            "tss": 20.13,
+            "tss_planned": null,
+            "distance_km": null,
+            "_status": "done"
           },
           {
             "date": "2026-12-02",
@@ -61690,7 +61710,24 @@
           }
         ]
       },
-      "completed_sessions": [],
+      "completed_sessions": [
+        {
+          "date": "2026-12-01",
+          "title": "Indoor Cycling",
+          "sport": "Bike",
+          "duration_hours": 1.001288890838623,
+          "distance_km": null,
+          "tss": 44.93
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Sauna after massage",
+          "sport": "Other",
+          "duration_hours": 0.4918805658817291,
+          "distance_km": null,
+          "tss": 20.13
+        }
+      ],
       "missed_sessions": [
         {
           "date": "2026-11-30",
@@ -62570,8 +62607,8 @@
         },
         {
           "date": "2026-12-01",
-          "ctl": 144.4,
-          "atl": 138.9,
+          "ctl": 144.7,
+          "atl": 141,
           "tsb": -7
         }
       ],
@@ -62584,9 +62621,9 @@
         },
         {
           "week_start": "2026-11-30",
-          "tss": 0,
-          "hours": 0,
-          "ctl_end": 144.4
+          "tss": 65,
+          "hours": 1.49,
+          "ctl_end": 144.7
         },
         {
           "week_start": "2026-12-07",
@@ -63233,6 +63270,32 @@
             "comments": []
           },
           {
+            "id": "4087337336",
+            "date": "2026-12-01",
+            "title": "Indoor Cycling",
+            "sport": "Bike",
+            "duration_hours": 1.001288890838623,
+            "tss_planned": null,
+            "tss_actual": 44.93,
+            "status": "completed",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          },
+          {
+            "id": "4088217059",
+            "date": "2026-12-01",
+            "title": "Sauna after massage",
+            "sport": null,
+            "duration_hours": 0.4918805658817291,
+            "tss_planned": null,
+            "tss_actual": 20.13,
+            "status": "completed",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          },
+          {
             "id": "4081611856",
             "date": "2026-12-02",
             "title": "Swim | 16/12/18/4 x 50 + 800 PB&PD| Intervals",
@@ -63443,10 +63506,10 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 0,
+      "compliance_pct": 40,
       "weekly_tss_trend": [
         1050.46,
-        0,
+        65.06,
         0
       ]
     }
@@ -64650,6 +64713,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-01T04:40:04.258Z"
+    "checked_at": "2026-12-01T20:30:15.262Z"
   }
 }
