@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T20:30:15.249Z",
-  "as_of_date": "2026-12-01",
+  "generated_at": "2026-12-03T01:40:34.715Z",
+  "as_of_date": "2026-12-03",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,32 +61367,32 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 144.7,
-        "atl": 141,
-        "tsb": -7,
-        "status": "Tired (absorbing training)"
+        "ctl": 141.2,
+        "atl": 122.8,
+        "tsb": 15.7,
+        "status": "Fresh (race ready)"
       },
       "this_week": {
         "start": "2026-11-30",
         "end": "2026-12-06",
-        "sessions_planned": 14,
-        "sessions_completed": 2,
-        "sessions_missed": 3,
-        "sessions_due_to_date": 5,
-        "sessions_still_to_come": 9,
-        "sessions_planned_today": 4,
-        "compliance_pct": 40,
+        "sessions_planned": 15,
+        "sessions_completed": 3,
+        "sessions_missed": 6,
+        "sessions_due_to_date": 9,
+        "sessions_still_to_come": 6,
+        "sessions_planned_today": 3,
+        "compliance_pct": 33,
         "on_pace": false,
-        "total_tss": 65.06,
-        "total_hours": 1.49,
+        "total_tss": 104.32,
+        "total_hours": 2.16,
         "by_sport": {
           "Bike": {
             "hours": 1,
             "tss": 44.93
           },
           "Run": {
-            "hours": 0,
-            "tss": 0
+            "hours": 0.67,
+            "tss": 39.26
           },
           "Swim": {
             "hours": 0,
@@ -61442,7 +61442,7 @@
             "tss": null,
             "tss_planned": 49.98,
             "distance_km": 11.95,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-12-01",
@@ -61452,7 +61452,7 @@
             "tss": null,
             "tss_planned": null,
             "distance_km": 2,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-12-01",
@@ -61482,7 +61482,17 @@
             "tss": null,
             "tss_planned": null,
             "distance_km": 4,
-            "_status": "upcoming"
+            "_status": "missed"
+          },
+          {
+            "date": "2026-12-02",
+            "title": "Indoor Running",
+            "sport": "Run",
+            "duration_hours": 0.6682055592536926,
+            "tss": 39.26,
+            "tss_planned": null,
+            "distance_km": 7.1,
+            "_status": "done"
           },
           {
             "date": "2026-12-03",
@@ -61726,6 +61736,14 @@
           "duration_hours": 0.4918805658817291,
           "distance_km": null,
           "tss": 20.13
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Indoor Running",
+          "sport": "Run",
+          "duration_hours": 0.6682055592536926,
+          "distance_km": 7.1,
+          "tss": 39.26
         }
       ],
       "missed_sessions": [
@@ -61752,10 +61770,7 @@
           "duration_hours": 1.15,
           "distance_km": 3.04,
           "tss_planned": 68.98
-        }
-      ],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+        },
         {
           "date": "2026-12-01",
           "title": "56-60min | 8x 15s Sprints",
@@ -61779,7 +61794,10 @@
           "duration_hours": null,
           "distance_km": 4,
           "tss_planned": null
-        },
+        }
+      ],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
           "date": "2026-12-03",
           "title": "High carb day - no fiber",
@@ -61836,7 +61854,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 4
+        "days_out": 2
       },
       "focus_event": {
         "id": 37280222,
@@ -61845,7 +61863,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 4
+        "days_out": 2
       },
       "peaks": {
         "bike_20min_power": {
@@ -62101,18 +62119,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-08",
-          "ctl": 101.5,
-          "atl": 81.3,
-          "tsb": 31.6
-        },
-        {
-          "date": "2026-09-09",
-          "ctl": 101.6,
-          "atl": 84.5,
-          "tsb": 20.3
-        },
         {
           "date": "2026-09-10",
           "ctl": 102.3,
@@ -62610,6 +62616,18 @@
           "ctl": 144.7,
           "atl": 141,
           "tsb": -7
+        },
+        {
+          "date": "2026-12-02",
+          "ctl": 142.2,
+          "atl": 126.5,
+          "tsb": 3.7
+        },
+        {
+          "date": "2026-12-03",
+          "ctl": 141.2,
+          "atl": 122.8,
+          "tsb": 15.7
         }
       ],
       "weekly_trend": [
@@ -62621,9 +62639,9 @@
         },
         {
           "week_start": "2026-11-30",
-          "tss": 65,
-          "hours": 1.49,
-          "ctl_end": 144.7
+          "tss": 104,
+          "hours": 2.16,
+          "ctl_end": 141.2
         },
         {
           "week_start": "2026-12-07",
@@ -62633,26 +62651,6 @@
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-01",
-          "sleep_hours": 7.32,
-          "deep": 1.05,
-          "light": 3.7,
-          "rem": 2.3,
-          "awake": 0.27000046,
-          "hrv": 54,
-          "resting_hr": 55
-        },
-        {
-          "date": "2026-11-02",
-          "sleep_hours": 9.72,
-          "deep": 1.36,
-          "light": 6.23,
-          "rem": 1.51,
-          "awake": 0.6200006,
-          "hrv": 59,
-          "resting_hr": 52
-        },
         {
           "date": "2026-11-03",
           "sleep_hours": 7.35,
@@ -62942,6 +62940,16 @@
           "awake": 0.20000076,
           "hrv": 71,
           "resting_hr": 48
+        },
+        {
+          "date": "2026-12-02",
+          "sleep_hours": 7.53,
+          "deep": 2.05,
+          "light": 4.31,
+          "rem": 0.93,
+          "awake": 0.24000055,
+          "hrv": 68,
+          "resting_hr": 50
         }
       ],
       "flags": [],
@@ -63309,6 +63317,19 @@
             "comments": []
           },
           {
+            "id": "4089153949",
+            "date": "2026-12-02",
+            "title": "Indoor Running",
+            "sport": "Run",
+            "duration_hours": 0.6682055592536926,
+            "tss_planned": null,
+            "tss_actual": 39.26,
+            "status": "completed",
+            "distance_km": 7.1,
+            "description": "",
+            "comments": []
+          },
+          {
             "id": "4081630721",
             "date": "2026-12-03",
             "title": "High carb day - no fiber",
@@ -63506,10 +63527,10 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 40,
+      "compliance_pct": 33,
       "weekly_tss_trend": [
         1050.46,
-        65.06,
+        104.32,
         0
       ]
     }
@@ -64713,6 +64734,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-01T20:30:15.262Z"
+    "checked_at": "2026-12-03T01:40:34.729Z"
   }
 }
