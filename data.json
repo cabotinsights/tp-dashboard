@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T07:44:20.356Z",
-  "as_of_date": "2026-12-04",
+  "generated_at": "2026-12-05T11:32:20.151Z",
+  "as_of_date": "2026-12-05",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,9 +61367,9 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 137.8,
-        "atl": 106,
-        "tsb": 27.1,
+        "ctl": 134.5,
+        "atl": 90.9,
+        "tsb": 31.7,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
@@ -61380,7 +61380,7 @@
         "sessions_missed": 8,
         "sessions_due_to_date": 16,
         "sessions_still_to_come": 1,
-        "sessions_planned_today": 3,
+        "sessions_planned_today": 0,
         "compliance_pct": 50,
         "on_pace": false,
         "total_tss": 200.19,
@@ -61884,13 +61884,13 @@
         }
       ],
       "next_event": {
-        "id": 37280222,
-        "name": "Muscat IM",
-        "date": "2026-12-05",
+        "id": 37384421,
+        "name": "T100 Dubai",
+        "date": "2027-11-14",
         "type": "MultisportTriathlon",
-        "priority": "A",
-        "race_type_duration": "TriOverFourHours",
-        "days_out": 1
+        "priority": "B",
+        "race_type_duration": "TriTwoToFourHours",
+        "days_out": 344
       },
       "focus_event": {
         "id": 37280222,
@@ -61899,7 +61899,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 1
+        "days_out": 0
       },
       "peaks": {
         "bike_20min_power": {
@@ -62155,12 +62155,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-11",
-          "ctl": 107.4,
-          "atl": 123.5,
-          "tsb": 11
-        },
         {
           "date": "2026-09-12",
           "ctl": 104.8,
@@ -62664,6 +62658,12 @@
           "ctl": 137.8,
           "atl": 106,
           "tsb": 27.1
+        },
+        {
+          "date": "2026-12-05",
+          "ctl": 134.5,
+          "atl": 90.9,
+          "tsb": 31.7
         }
       ],
       "weekly_trend": [
@@ -62677,7 +62677,7 @@
           "week_start": "2026-11-30",
           "tss": 200,
           "hours": 4.34,
-          "ctl_end": 137.8
+          "ctl_end": 134.5
         },
         {
           "week_start": "2026-12-07",
@@ -62687,16 +62687,6 @@
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-04",
-          "sleep_hours": 7.72,
-          "deep": 0.95,
-          "light": 4.51,
-          "rem": 2.11,
-          "awake": 0.14999986,
-          "hrv": 74,
-          "resting_hr": 52
-        },
         {
           "date": "2026-11-05",
           "sleep_hours": 7.75,
@@ -62996,6 +62986,16 @@
           "awake": 0.1399998,
           "hrv": 47,
           "resting_hr": 52
+        },
+        {
+          "date": "2026-12-05",
+          "sleep_hours": 6.38,
+          "deep": 0.93,
+          "light": 3.75,
+          "rem": 1.1,
+          "awake": 0.60000026,
+          "hrv": 56,
+          "resting_hr": 53
         }
       ],
       "flags": [],
@@ -64806,6 +64806,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-04T07:44:20.368Z"
+    "checked_at": "2026-12-05T11:32:20.159Z"
   }
 }
