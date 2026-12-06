@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T11:32:20.151Z",
-  "as_of_date": "2026-12-05",
+  "generated_at": "2026-12-06T11:27:00.496Z",
+  "as_of_date": "2026-12-06",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,32 +61367,32 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 134.5,
-        "atl": 90.9,
-        "tsb": 31.7,
-        "status": "Very Fresh (detraining risk)"
+        "ctl": 147.2,
+        "atl": 162.7,
+        "tsb": -29.7,
+        "status": "Exhausted (overreaching risk)"
       },
       "this_week": {
         "start": "2026-11-30",
         "end": "2026-12-06",
-        "sessions_planned": 17,
-        "sessions_completed": 8,
+        "sessions_planned": 19,
+        "sessions_completed": 10,
         "sessions_missed": 8,
-        "sessions_due_to_date": 16,
+        "sessions_due_to_date": 18,
         "sessions_still_to_come": 1,
-        "sessions_planned_today": 0,
-        "compliance_pct": 50,
+        "sessions_planned_today": 1,
+        "compliance_pct": 56,
         "on_pace": false,
-        "total_tss": 200.19,
-        "total_hours": 4.34,
+        "total_tss": 815.59,
+        "total_hours": 13.41,
         "by_sport": {
           "Bike": {
-            "hours": 2.58,
-            "tss": 104.1
+            "hours": 7.91,
+            "tss": 356.08
           },
           "Run": {
-            "hours": 0.95,
-            "tss": 60.99
+            "hours": 4.69,
+            "tss": 424.41
           },
           "Swim": {
             "hours": 0.32,
@@ -61562,6 +61562,26 @@
             "tss": 21.73,
             "tss_planned": null,
             "distance_km": 2.82,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-05",
+            "title": "Running",
+            "sport": "Run",
+            "duration_hours": 3.7379915714263916,
+            "tss": 363.42,
+            "tss_planned": null,
+            "distance_km": 41.5,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-05",
+            "title": "Road Cycling",
+            "sport": "Bike",
+            "duration_hours": 5.328769683837891,
+            "tss": 251.98,
+            "tss_planned": null,
+            "distance_km": 179.42,
             "_status": "done"
           },
           {
@@ -61804,6 +61824,22 @@
           "duration_hours": 0.2834305465221405,
           "distance_km": 2.82,
           "tss": 21.73
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Running",
+          "sport": "Run",
+          "duration_hours": 3.7379915714263916,
+          "distance_km": 41.5,
+          "tss": 363.42
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Road Cycling",
+          "sport": "Bike",
+          "duration_hours": 5.328769683837891,
+          "distance_km": 179.42,
+          "tss": 251.98
         }
       ],
       "missed_sessions": [
@@ -61890,16 +61926,16 @@
         "type": "MultisportTriathlon",
         "priority": "B",
         "race_type_duration": "TriTwoToFourHours",
-        "days_out": 344
+        "days_out": 343
       },
       "focus_event": {
-        "id": 37280222,
+        "id": 37384415,
         "name": "Muscat IM",
-        "date": "2026-12-05",
+        "date": "2027-12-04",
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 0
+        "days_out": 363
       },
       "peaks": {
         "bike_20min_power": {
@@ -62155,12 +62191,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-12",
-          "ctl": 104.8,
-          "atl": 105.9,
-          "tsb": -16.1
-        },
         {
           "date": "2026-09-13",
           "ctl": 105,
@@ -62661,9 +62691,15 @@
         },
         {
           "date": "2026-12-05",
-          "ctl": 134.5,
-          "atl": 90.9,
+          "ctl": 149.2,
+          "atl": 178.8,
           "tsb": 31.7
+        },
+        {
+          "date": "2026-12-06",
+          "ctl": 147.2,
+          "atl": 162.7,
+          "tsb": -29.7
         }
       ],
       "weekly_trend": [
@@ -62675,28 +62711,18 @@
         },
         {
           "week_start": "2026-11-30",
-          "tss": 200,
-          "hours": 4.34,
-          "ctl_end": 134.5
+          "tss": 816,
+          "hours": 13.41,
+          "ctl_end": 147.2
         },
         {
           "week_start": "2026-12-07",
           "tss": 0,
           "hours": 0,
-          "ctl_end": null
+          "ctl_end": 147.2
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-05",
-          "sleep_hours": 7.75,
-          "deep": 1.33,
-          "light": 4.23,
-          "rem": 1.26,
-          "awake": 0.93000007,
-          "hrv": 80,
-          "resting_hr": 49
-        },
         {
           "date": "2026-11-06",
           "sleep_hours": 6.18,
@@ -62996,6 +63022,16 @@
           "awake": 0.60000026,
           "hrv": 56,
           "resting_hr": 53
+        },
+        {
+          "date": "2026-12-06",
+          "sleep_hours": 9.22,
+          "deep": 2.23,
+          "light": 4.48,
+          "rem": 2.25,
+          "awake": 0.26000023,
+          "hrv": 44,
+          "resting_hr": 57
         }
       ],
       "flags": [],
@@ -63467,6 +63503,32 @@
             "comments": []
           },
           {
+            "id": "4094685212",
+            "date": "2026-12-05",
+            "title": "Running",
+            "sport": "Run",
+            "duration_hours": 3.7379915714263916,
+            "tss_planned": null,
+            "tss_actual": 363.42,
+            "status": "completed",
+            "distance_km": 41.5,
+            "description": "",
+            "comments": []
+          },
+          {
+            "id": "4094685224",
+            "date": "2026-12-05",
+            "title": "Road Cycling",
+            "sport": "Bike",
+            "duration_hours": 5.328769683837891,
+            "tss_planned": null,
+            "tss_actual": 251.98,
+            "status": "completed",
+            "distance_km": 179.42,
+            "description": "",
+            "comments": []
+          },
+          {
             "id": "4081581829",
             "date": "2026-12-06",
             "title": "Open Water Swimming",
@@ -63593,16 +63655,16 @@
           "date": "2026-10-30"
         },
         "longest_ride": {
-          "value": 110,
-          "date": "2026-11-28"
+          "value": 179,
+          "date": "2026-12-05"
         }
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 50,
+      "compliance_pct": 56,
       "weekly_tss_trend": [
         1050.46,
-        200.18999999999997,
+        815.59,
         0
       ]
     }
@@ -64806,6 +64868,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-05T11:32:20.159Z"
+    "checked_at": "2026-12-06T11:27:00.510Z"
   }
 }
