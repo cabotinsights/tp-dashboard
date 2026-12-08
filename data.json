@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T12:45:10.380Z",
-  "as_of_date": "2026-12-07",
+  "generated_at": "2026-12-08T13:58:11.363Z",
+  "as_of_date": "2026-12-08",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,24 +61367,24 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 142.6,
-        "atl": 134,
-        "tsb": -7.7,
-        "status": "Tired (absorbing training)"
+        "ctl": 139.5,
+        "atl": 116.9,
+        "tsb": 8.6,
+        "status": "Neutral (normal training)"
       },
       "this_week": {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "sessions_planned": 7,
-        "sessions_completed": 1,
+        "sessions_planned": 9,
+        "sessions_completed": 4,
         "sessions_missed": 0,
-        "sessions_due_to_date": 1,
-        "sessions_still_to_come": 6,
-        "sessions_planned_today": 1,
+        "sessions_due_to_date": 4,
+        "sessions_still_to_come": 5,
+        "sessions_planned_today": 3,
         "compliance_pct": 100,
         "on_pace": true,
-        "total_tss": 18.43,
-        "total_hours": 0.5,
+        "total_tss": 32.92,
+        "total_hours": 0.86,
         "by_sport": {
           "Bike": {
             "hours": 0.5,
@@ -61395,8 +61395,8 @@
             "tss": 0
           },
           "Swim": {
-            "hours": 0,
-            "tss": 0
+            "hours": 0.36,
+            "tss": 14.49
           },
           "Other": {
             "hours": 0,
@@ -61418,11 +61418,31 @@
             "date": "2026-12-08",
             "title": "Recovery | 4x 100-300-200-100m-50m | Z2",
             "sport": "Swim",
-            "duration_hours": 0.5833333333333334,
-            "tss": null,
+            "duration_hours": 0.20106388833787706,
+            "tss": 10.08,
             "tss_planned": 37.2,
-            "distance_km": 1.5,
-            "_status": "upcoming"
+            "distance_km": 0.5,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-08",
+            "title": "Lap Swimming",
+            "sport": "Swim",
+            "duration_hours": 0.14640555434756808,
+            "tss": 4.11,
+            "tss_planned": null,
+            "distance_km": 0.3,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-08",
+            "title": "Lap Swimming",
+            "sport": "Swim",
+            "duration_hours": 0.009352777269151475,
+            "tss": 0.3,
+            "tss_planned": null,
+            "distance_km": 0.02,
+            "_status": "done"
           },
           {
             "date": "2026-12-09",
@@ -61708,19 +61728,35 @@
           "duration_hours": 0.5004444122314453,
           "distance_km": null,
           "tss": 18.43
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Recovery | 4x 100-300-200-100m-50m | Z2",
+          "sport": "Swim",
+          "duration_hours": 0.20106388833787706,
+          "distance_km": 0.5,
+          "tss": 10.08
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Lap Swimming",
+          "sport": "Swim",
+          "duration_hours": 0.14640555434756808,
+          "distance_km": 0.3,
+          "tss": 4.11
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Lap Swimming",
+          "sport": "Swim",
+          "duration_hours": 0.009352777269151475,
+          "distance_km": 0.02,
+          "tss": 0.3
         }
       ],
       "missed_sessions": [],
       "planned_sessions": [],
       "upcoming_sessions": [
-        {
-          "date": "2026-12-08",
-          "title": "Recovery | 4x 100-300-200-100m-50m | Z2",
-          "sport": "Swim",
-          "duration_hours": 0.5833333333333334,
-          "distance_km": 1.5,
-          "tss_planned": 37.2
-        },
         {
           "date": "2026-12-09",
           "title": "Run | 30min Easy | Recovery",
@@ -61769,7 +61805,7 @@
         "type": "MultisportTriathlon",
         "priority": "B",
         "race_type_duration": "TriTwoToFourHours",
-        "days_out": 342
+        "days_out": 341
       },
       "focus_event": {
         "id": 37384415,
@@ -61778,7 +61814,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 362
+        "days_out": 361
       },
       "peaks": {
         "bike_20min_power": {
@@ -62034,12 +62070,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-14",
-          "ctl": 102.5,
-          "atl": 91.3,
-          "tsb": -1.5
-        },
         {
           "date": "2026-09-15",
           "ctl": 101.7,
@@ -62543,6 +62573,12 @@
           "ctl": 142.6,
           "atl": 134,
           "tsb": -7.7
+        },
+        {
+          "date": "2026-12-08",
+          "ctl": 139.5,
+          "atl": 116.9,
+          "tsb": 8.6
         }
       ],
       "weekly_trend": [
@@ -62554,22 +62590,12 @@
         },
         {
           "week_start": "2026-12-07",
-          "tss": 18,
-          "hours": 0.5,
-          "ctl_end": 142.6
+          "tss": 33,
+          "hours": 0.86,
+          "ctl_end": 139.5
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-07",
-          "sleep_hours": 5.87,
-          "deep": 1.2,
-          "light": 3.25,
-          "rem": 1.16,
-          "awake": 0.2600001,
-          "hrv": 47,
-          "resting_hr": 53
-        },
         {
           "date": "2026-11-08",
           "sleep_hours": 7.55,
@@ -62869,6 +62895,16 @@
           "awake": 0.30999994,
           "hrv": 86,
           "resting_hr": 49
+        },
+        {
+          "date": "2026-12-08",
+          "sleep_hours": 10.48,
+          "deep": 1.16,
+          "light": 6.11,
+          "rem": 2.48,
+          "awake": 0.72999954,
+          "hrv": 61,
+          "resting_hr": 52
         }
       ],
       "flags": [],
@@ -63214,12 +63250,38 @@
             "date": "2026-12-08",
             "title": "Recovery | 4x 100-300-200-100m-50m | Z2",
             "sport": "Swim",
-            "duration_hours": 0.5833333333333334,
+            "duration_hours": 0.20106388833787706,
             "tss_planned": 37.2,
-            "tss_actual": null,
-            "status": "planned",
-            "distance_km": 1.5,
+            "tss_actual": 10.08,
+            "status": "completed",
+            "distance_km": 0.5,
             "description": "Warm Up\n--------------------------------------\n4x 100 easy\n--------------------------------------\n1x 300m Pull buoy - rest 30's\n2x 200m Easy PB + P- rest 20's\n3x 100m Easy rest 15's\n---------------------------------------\n2x 50m\ncool down",
+            "comments": []
+          },
+          {
+            "id": "4099902703",
+            "date": "2026-12-08",
+            "title": "Lap Swimming",
+            "sport": "Swim",
+            "duration_hours": 0.14640555434756808,
+            "tss_planned": null,
+            "tss_actual": 4.11,
+            "status": "completed",
+            "distance_km": 0.3,
+            "description": "",
+            "comments": []
+          },
+          {
+            "id": "4099903962",
+            "date": "2026-12-08",
+            "title": "Lap Swimming",
+            "sport": "Swim",
+            "duration_hours": 0.009352777269151475,
+            "tss_planned": null,
+            "tss_actual": 0.3,
+            "status": "completed",
+            "distance_km": 0.02,
+            "description": "",
             "comments": []
           },
           {
@@ -63304,7 +63366,7 @@
       "compliance_pct": 100,
       "weekly_tss_trend": [
         815.59,
-        18.43
+        32.919999999999995
       ]
     }
   },
@@ -64507,6 +64569,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-07T12:45:10.395Z"
+    "checked_at": "2026-12-08T13:58:11.378Z"
   }
 }
