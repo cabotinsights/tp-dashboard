@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T13:58:11.363Z",
-  "as_of_date": "2026-12-08",
+  "generated_at": "2026-12-09T15:58:46.700Z",
+  "as_of_date": "2026-12-09",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,10 +61367,10 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 139.5,
-        "atl": 116.9,
-        "tsb": 8.6,
-        "status": "Neutral (normal training)"
+        "ctl": 137,
+        "atl": 105,
+        "tsb": 22.6,
+        "status": "Fresh (race ready)"
       },
       "this_week": {
         "start": "2026-12-07",
@@ -61380,7 +61380,7 @@
         "sessions_missed": 0,
         "sessions_due_to_date": 4,
         "sessions_still_to_come": 5,
-        "sessions_planned_today": 3,
+        "sessions_planned_today": 1,
         "compliance_pct": 100,
         "on_pace": true,
         "total_tss": 32.92,
@@ -61805,7 +61805,7 @@
         "type": "MultisportTriathlon",
         "priority": "B",
         "race_type_duration": "TriTwoToFourHours",
-        "days_out": 341
+        "days_out": 340
       },
       "focus_event": {
         "id": 37384415,
@@ -61814,7 +61814,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 361
+        "days_out": 360
       },
       "peaks": {
         "bike_20min_power": {
@@ -62070,12 +62070,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-15",
-          "ctl": 101.7,
-          "atl": 88.3,
-          "tsb": 11.2
-        },
         {
           "date": "2026-09-16",
           "ctl": 100.5,
@@ -62579,6 +62573,12 @@
           "ctl": 139.5,
           "atl": 116.9,
           "tsb": 8.6
+        },
+        {
+          "date": "2026-12-09",
+          "ctl": 137,
+          "atl": 105,
+          "tsb": 22.6
         }
       ],
       "weekly_trend": [
@@ -62592,20 +62592,10 @@
           "week_start": "2026-12-07",
           "tss": 33,
           "hours": 0.86,
-          "ctl_end": 139.5
+          "ctl_end": 137
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-08",
-          "sleep_hours": 7.55,
-          "deep": 1.16,
-          "light": 3.4,
-          "rem": 1.91,
-          "awake": 1.0800003,
-          "hrv": 44,
-          "resting_hr": 55
-        },
         {
           "date": "2026-11-09",
           "sleep_hours": 9.65,
@@ -62905,6 +62895,16 @@
           "awake": 0.72999954,
           "hrv": 61,
           "resting_hr": 52
+        },
+        {
+          "date": "2026-12-09",
+          "sleep_hours": 8.53,
+          "deep": 1.8,
+          "light": 3.93,
+          "rem": 1.63,
+          "awake": 1.1699995,
+          "hrv": 72,
+          "resting_hr": 51
         }
       ],
       "flags": [],
@@ -64569,6 +64569,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-08T13:58:11.378Z"
+    "checked_at": "2026-12-09T15:58:46.715Z"
   }
 }
