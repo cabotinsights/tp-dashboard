@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:37:43.558Z",
+  "generated_at": "2026-12-10T17:46:14.747Z",
   "as_of_date": "2026-12-10",
   "me": "stephen-bates",
   "athletes": {
@@ -61367,24 +61367,24 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 134.1,
-        "atl": 93,
+        "ctl": 134.5,
+        "atl": 95.2,
         "tsb": 36,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "sessions_planned": 9,
-        "sessions_completed": 5,
+        "sessions_planned": 10,
+        "sessions_completed": 6,
         "sessions_missed": 1,
-        "sessions_due_to_date": 6,
+        "sessions_due_to_date": 7,
         "sessions_still_to_come": 3,
-        "sessions_planned_today": 1,
-        "compliance_pct": 83,
+        "sessions_planned_today": 2,
+        "compliance_pct": 86,
         "on_pace": false,
-        "total_tss": 82.37,
-        "total_hours": 1.39,
+        "total_tss": 98.01,
+        "total_hours": 1.86,
         "by_sport": {
           "Bike": {
             "hours": 0.5,
@@ -61399,8 +61399,8 @@
             "tss": 14.49
           },
           "Other": {
-            "hours": 0,
-            "tss": 0
+            "hours": 0.46,
+            "tss": 15.64
           }
         },
         "sessions": [
@@ -61462,6 +61462,16 @@
             "tss": 49.45,
             "tss_planned": 33.12,
             "distance_km": 6.03,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-10",
+            "title": "Other",
+            "sport": "Other",
+            "duration_hours": 0.4625944495201111,
+            "tss": 15.64,
+            "tss_planned": null,
+            "distance_km": null,
             "_status": "done"
           },
           {
@@ -61760,6 +61770,14 @@
           "duration_hours": 0.5363388657569885,
           "distance_km": 6.03,
           "tss": 49.45
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Other",
+          "sport": "Other",
+          "duration_hours": 0.4625944495201111,
+          "distance_km": null,
+          "tss": 15.64
         }
       ],
       "missed_sessions": [
@@ -62577,8 +62595,8 @@
         },
         {
           "date": "2026-12-10",
-          "ctl": 134.1,
-          "atl": 93,
+          "ctl": 134.5,
+          "atl": 95.2,
           "tsb": 36
         }
       ],
@@ -62591,9 +62609,9 @@
         },
         {
           "week_start": "2026-12-07",
-          "tss": 82,
-          "hours": 1.39,
-          "ctl_end": 134.1
+          "tss": 98,
+          "hours": 1.86,
+          "ctl_end": 134.5
         }
       ],
       "recovery": [
@@ -63312,6 +63330,19 @@
             "comments": []
           },
           {
+            "id": "4103338309",
+            "date": "2026-12-10",
+            "title": "Other",
+            "sport": null,
+            "duration_hours": 0.4625944495201111,
+            "tss_planned": null,
+            "tss_actual": 15.64,
+            "status": "completed",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          },
+          {
             "id": "4081617425",
             "date": "2026-12-11",
             "title": "Open Water Swimming",
@@ -63364,10 +63395,10 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 83,
+      "compliance_pct": 86,
       "weekly_tss_trend": [
         815.59,
-        82.37
+        98.01
       ]
     }
   },
@@ -64570,6 +64601,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-10T11:37:43.567Z"
+    "checked_at": "2026-12-10T17:46:14.757Z"
   }
 }
