@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:03:18.050Z",
-  "as_of_date": "2026-12-11",
+  "generated_at": "2026-12-12T17:45:49.413Z",
+  "as_of_date": "2026-12-12",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,28 +61367,28 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 132.9,
-        "atl": 91,
-        "tsb": 39.3,
+        "ctl": 128.7,
+        "atl": 73.2,
+        "tsb": 49.7,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "sessions_planned": 10,
-        "sessions_completed": 6,
-        "sessions_missed": 1,
-        "sessions_due_to_date": 7,
-        "sessions_still_to_come": 3,
-        "sessions_planned_today": 1,
-        "compliance_pct": 86,
+        "sessions_planned": 11,
+        "sessions_completed": 7,
+        "sessions_missed": 2,
+        "sessions_due_to_date": 9,
+        "sessions_still_to_come": 2,
+        "sessions_planned_today": 2,
+        "compliance_pct": 78,
         "on_pace": false,
-        "total_tss": 98.01,
-        "total_hours": 1.86,
+        "total_tss": 120.91,
+        "total_hours": 2.64,
         "by_sport": {
           "Bike": {
-            "hours": 0.5,
-            "tss": 18.43
+            "hours": 1.28,
+            "tss": 41.33
           },
           "Run": {
             "hours": 0.54,
@@ -61482,7 +61482,7 @@
             "tss": null,
             "tss_planned": 66,
             "distance_km": null,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-12-12",
@@ -61493,6 +61493,16 @@
             "tss_planned": null,
             "distance_km": null,
             "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-12",
+            "title": "Road Cycling",
+            "sport": "Bike",
+            "duration_hours": 0.7841222286224365,
+            "tss": 22.9,
+            "tss_planned": null,
+            "distance_km": 21.58,
+            "_status": "done"
           },
           {
             "date": "2026-12-13",
@@ -61778,6 +61788,14 @@
           "duration_hours": 0.4625944495201111,
           "distance_km": null,
           "tss": 15.64
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Road Cycling",
+          "sport": "Bike",
+          "duration_hours": 0.7841222286224365,
+          "distance_km": 21.58,
+          "tss": 22.9
         }
       ],
       "missed_sessions": [
@@ -61788,10 +61806,7 @@
           "duration_hours": null,
           "distance_km": null,
           "tss_planned": null
-        }
-      ],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+        },
         {
           "date": "2026-12-11",
           "title": "Open Water Swimming",
@@ -61799,7 +61814,10 @@
           "duration_hours": 0.8333333333333334,
           "distance_km": null,
           "tss_planned": 66
-        },
+        }
+      ],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
           "date": "2026-12-12",
           "title": "REST DAY",
@@ -61824,7 +61842,7 @@
         "type": "MultisportTriathlon",
         "priority": "B",
         "race_type_duration": "TriTwoToFourHours",
-        "days_out": 338
+        "days_out": 337
       },
       "focus_event": {
         "id": 37384415,
@@ -61833,7 +61851,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 358
+        "days_out": 357
       },
       "peaks": {
         "bike_20min_power": {
@@ -62089,12 +62107,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-18",
-          "ctl": 95.8,
-          "atl": 61,
-          "tsb": 27
-        },
         {
           "date": "2026-09-19",
           "ctl": 97,
@@ -62595,9 +62607,15 @@
         },
         {
           "date": "2026-12-11",
-          "ctl": 132.9,
-          "atl": 91,
+          "ctl": 131.3,
+          "atl": 81.6,
           "tsb": 39.3
+        },
+        {
+          "date": "2026-12-12",
+          "ctl": 128.7,
+          "atl": 73.2,
+          "tsb": 49.7
         }
       ],
       "weekly_trend": [
@@ -62609,22 +62627,12 @@
         },
         {
           "week_start": "2026-12-07",
-          "tss": 98,
-          "hours": 1.86,
-          "ctl_end": 132.9
+          "tss": 121,
+          "hours": 2.64,
+          "ctl_end": 128.7
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-11",
-          "sleep_hours": 6.82,
-          "deep": 0.63,
-          "light": 4.33,
-          "rem": 1,
-          "awake": 0.86000013,
-          "hrv": 59,
-          "resting_hr": 53
-        },
         {
           "date": "2026-11-12",
           "sleep_hours": 9.38,
@@ -62924,6 +62932,16 @@
           "awake": 1.2,
           "hrv": 72,
           "resting_hr": 48
+        },
+        {
+          "date": "2026-12-12",
+          "sleep_hours": 8.2,
+          "deep": 1.6,
+          "light": 4.66,
+          "rem": 1.26,
+          "awake": 0.68000007,
+          "hrv": 63,
+          "resting_hr": 53
         }
       ],
       "flags": [],
@@ -63369,6 +63387,19 @@
             "comments": []
           },
           {
+            "id": "4105770349",
+            "date": "2026-12-12",
+            "title": "Road Cycling",
+            "sport": "Bike",
+            "duration_hours": 0.7841222286224365,
+            "tss_planned": null,
+            "tss_actual": 22.9,
+            "status": "completed",
+            "distance_km": 21.58,
+            "description": "",
+            "comments": []
+          },
+          {
             "id": "4081617749",
             "date": "2026-12-13",
             "title": "REST DAY",
@@ -63395,10 +63426,10 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 86,
+      "compliance_pct": 78,
       "weekly_tss_trend": [
         815.59,
-        98.01
+        120.91
       ]
     }
   },
@@ -64601,6 +64632,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-11T19:03:18.067Z"
+    "checked_at": "2026-12-12T17:45:49.429Z"
   }
 }
