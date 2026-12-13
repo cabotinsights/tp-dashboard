@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:45:49.413Z",
-  "as_of_date": "2026-12-12",
+  "generated_at": "2026-12-13T17:03:57.733Z",
+  "as_of_date": "2026-12-13",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,40 +61367,40 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 128.7,
-        "atl": 73.2,
-        "tsb": 49.7,
+        "ctl": 127.5,
+        "atl": 73.6,
+        "tsb": 55.5,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-07",
         "end": "2026-12-13",
-        "sessions_planned": 11,
-        "sessions_completed": 7,
-        "sessions_missed": 2,
-        "sessions_due_to_date": 9,
-        "sessions_still_to_come": 2,
-        "sessions_planned_today": 2,
-        "compliance_pct": 78,
+        "sessions_planned": 13,
+        "sessions_completed": 9,
+        "sessions_missed": 3,
+        "sessions_due_to_date": 12,
+        "sessions_still_to_come": 1,
+        "sessions_planned_today": 3,
+        "compliance_pct": 75,
         "on_pace": false,
-        "total_tss": 120.91,
-        "total_hours": 2.64,
+        "total_tss": 196.46,
+        "total_hours": 3.73,
         "by_sport": {
           "Bike": {
             "hours": 1.28,
             "tss": 41.33
           },
           "Run": {
-            "hours": 0.54,
-            "tss": 49.45
+            "hours": 1.29,
+            "tss": 110.93
           },
           "Swim": {
             "hours": 0.36,
             "tss": 14.49
           },
           "Other": {
-            "hours": 0.46,
-            "tss": 15.64
+            "hours": 0.8,
+            "tss": 29.71
           }
         },
         "sessions": [
@@ -61492,7 +61492,7 @@
             "tss": null,
             "tss_planned": null,
             "distance_km": null,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-12-12",
@@ -61513,6 +61513,26 @@
             "tss_planned": null,
             "distance_km": null,
             "_status": "upcoming"
+          },
+          {
+            "date": "2026-12-13",
+            "title": "Running",
+            "sport": "Run",
+            "duration_hours": 0.7586417198181152,
+            "tss": 61.48,
+            "tss_planned": null,
+            "distance_km": 8.03,
+            "_status": "done"
+          },
+          {
+            "date": "2026-12-13",
+            "title": "Other",
+            "sport": "Other",
+            "duration_hours": 0.3348388969898224,
+            "tss": 14.07,
+            "tss_planned": null,
+            "distance_km": null,
+            "_status": "done"
           }
         ]
       },
@@ -61796,6 +61816,22 @@
           "duration_hours": 0.7841222286224365,
           "distance_km": 21.58,
           "tss": 22.9
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Running",
+          "sport": "Run",
+          "duration_hours": 0.7586417198181152,
+          "distance_km": 8.03,
+          "tss": 61.48
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Other",
+          "sport": "Other",
+          "duration_hours": 0.3348388969898224,
+          "distance_km": null,
+          "tss": 14.07
         }
       ],
       "missed_sessions": [
@@ -61814,10 +61850,7 @@
           "duration_hours": 0.8333333333333334,
           "distance_km": null,
           "tss_planned": 66
-        }
-      ],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+        },
         {
           "date": "2026-12-12",
           "title": "REST DAY",
@@ -61825,7 +61858,10 @@
           "duration_hours": null,
           "distance_km": null,
           "tss_planned": null
-        },
+        }
+      ],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
           "date": "2026-12-13",
           "title": "REST DAY",
@@ -61836,22 +61872,22 @@
         }
       ],
       "next_event": {
-        "id": 37384421,
-        "name": "T100 Dubai",
-        "date": "2027-11-14",
-        "type": "MultisportTriathlon",
-        "priority": "B",
-        "race_type_duration": "TriTwoToFourHours",
-        "days_out": 337
+        "id": 41736220,
+        "name": "Dublin 5km",
+        "date": "2027-01-01",
+        "type": "RunningRoad",
+        "priority": "C",
+        "race_type_duration": "RunUnderOneHour",
+        "days_out": 19
       },
       "focus_event": {
-        "id": 37384415,
-        "name": "Muscat IM",
-        "date": "2027-12-04",
+        "id": 41736224,
+        "name": "Muscat 70.3",
+        "date": "2027-02-06",
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 357
+        "days_out": 55
       },
       "peaks": {
         "bike_20min_power": {
@@ -62107,12 +62143,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-19",
-          "ctl": 97,
-          "atl": 73.4,
-          "tsb": 34.8
-        },
         {
           "date": "2026-09-20",
           "ctl": 94.7,
@@ -62616,6 +62646,12 @@
           "ctl": 128.7,
           "atl": 73.2,
           "tsb": 49.7
+        },
+        {
+          "date": "2026-12-13",
+          "ctl": 127.5,
+          "atl": 73.6,
+          "tsb": 55.5
         }
       ],
       "weekly_trend": [
@@ -62627,22 +62663,18 @@
         },
         {
           "week_start": "2026-12-07",
-          "tss": 121,
-          "hours": 2.64,
-          "ctl_end": 128.7
+          "tss": 196,
+          "hours": 3.73,
+          "ctl_end": 127.5
+        },
+        {
+          "week_start": "2026-12-14",
+          "tss": 0,
+          "hours": 0,
+          "ctl_end": 127.5
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-12",
-          "sleep_hours": 9.38,
-          "deep": 1.31,
-          "light": 5.61,
-          "rem": 2.13,
-          "awake": 0.32999945,
-          "hrv": 72,
-          "resting_hr": 51
-        },
         {
           "date": "2026-11-13",
           "sleep_hours": 7.28,
@@ -62942,6 +62974,16 @@
           "awake": 0.68000007,
           "hrv": 63,
           "resting_hr": 53
+        },
+        {
+          "date": "2026-12-13",
+          "sleep_hours": 6.52,
+          "deep": 1.05,
+          "light": 3.78,
+          "rem": 1.08,
+          "awake": 0.61000025,
+          "hrv": 40,
+          "resting_hr": 56
         }
       ],
       "flags": [],
@@ -63411,6 +63453,125 @@
             "distance_km": null,
             "description": "Try and get some extra sleep. Keep routine of waking up. Use recovery methods to enhance recovery.",
             "comments": []
+          },
+          {
+            "id": "4107287499",
+            "date": "2026-12-13",
+            "title": "Running",
+            "sport": "Run",
+            "duration_hours": 0.7586417198181152,
+            "tss_planned": null,
+            "tss_actual": 61.48,
+            "status": "completed",
+            "distance_km": 8.03,
+            "description": "",
+            "comments": []
+          },
+          {
+            "id": "4108036414",
+            "date": "2026-12-13",
+            "title": "Other",
+            "sport": null,
+            "duration_hours": 0.3348388969898224,
+            "tss_planned": null,
+            "tss_actual": 14.07,
+            "status": "completed",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          }
+        ],
+        "2026-12-14": [
+          {
+            "id": "4107449733",
+            "date": "2026-12-14",
+            "title": "5x 100m, 40x 25m, 2x 200m",
+            "sport": "Swim",
+            "duration_hours": 0.75,
+            "tss_planned": 1.36,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 1.9,
+            "description": "WU: 5x 100m\nMS:\n20x 25 swim - rest 10s PB only\n20x 25 Pads only - kick controlled - rest 10s\n200m Easy continues !\nCD:\n200m",
+            "comments": []
+          },
+          {
+            "id": "4107449816",
+            "date": "2026-12-15",
+            "title": "Endurance & Base: Zone 2 with Flat Strides (All Levels)",
+            "sport": "Run",
+            "duration_hours": 1,
+            "tss_planned": 41.22,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 11.15,
+            "description": "SESSION:\n60-120M run aiming to keep heart rate between 75-85% threshold HR for most of the run.\n\nAt a convenient point, include 5x 30-second strides, taking the first 10-seconds to gradually build up your speed until you're running at an 8/10 intensity. Hold this intensity for 10-seconds, and then decelerate for another 10 seconds. The heart rate targets are just illustrative. You won't see a marked change in heart rate from these efforts, since they are very short. Take at least 2-mins to recover at a slow jog or walk between each stride.\n\nWhen running at 8/10, focus on keeping a high stride rate, driving your elbows backwards, and landing below your centre of mass (not over-striding) and keeping your pelvis in a tall neutral position. You should have shoulders relaxed. We're not looking for a max sprint, since your running form will be quite different when sprinting, compared to the form you use when racing. We're looking for a fast, but endurance-based running style.\n\nTERRAIN: The strides should be done on a flat section of road or smooth trail. The remainder of the run can be done on any route that allows you to keep your heart rate controlled.\n\nPURPOSE:\nThis session is intended to (i) develop endurance and all-round aerobic fitness through Zone 2 running and (ii) work on leg speed, running form and running economy when running on flat terrain through the addition of strides.",
+            "comments": []
+          },
+          {
+            "id": "4107449815",
+            "date": "2026-12-15",
+            "title": "16x 50m + 6x 100m",
+            "sport": "Swim",
+            "duration_hours": 0.6666666666666666,
+            "tss_planned": 22.7,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 1.8,
+            "description": "200 warm up\n8x 50 rest 20's (35 easy / 15 fast)\n8x 50 rest 15's (25 easy / 25 fast)\n100 easy\n2x 100 easy, rest 10's pb\n4x 100 mod, rest 10's pb\n100 cool down",
+            "comments": []
+          },
+          {
+            "id": "4107449845",
+            "date": "2026-12-16",
+            "title": "Easy riding 90min | HR",
+            "sport": "Bike",
+            "duration_hours": 1.5,
+            "tss_planned": 59.99,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "Please follow the workout details, with prescribed zones (and power targets if required) outlined below.\n\nNice and easy - conversational pace",
+            "comments": []
+          },
+          {
+            "id": "4107449887",
+            "date": "2026-12-17",
+            "title": "40min Easy | Pace",
+            "sport": "Run",
+            "duration_hours": 0.6666666666666666,
+            "tss_planned": 38.96,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 7.07,
+            "description": "Just nice and easy, getting into a nice rhythm.",
+            "comments": []
+          },
+          {
+            "id": "4107449886",
+            "date": "2026-12-17",
+            "title": "Technical ee | 50 Intervals Pull | Endurance",
+            "sport": "Swim",
+            "duration_hours": null,
+            "tss_planned": null,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": 2.2,
+            "description": "Warm Up:\n__________________________________________\nPB or Swim\n1 x 200\n2 x 100\n4 x 50 as 15 fast 35 easy\n\nMain Set:\n__________________________________________\n:\n10 x 50 PB/Band as 25 fast / 25 easy\n10 x 50 PB/PD as 1 fast / 1 easy\n1 x 100 PB or swim easy recovery\n10 sec rests for all\n\nCool Down:\n__________________________________________\n1 x 500 PB/PD continuous as:\n100 easy / 100 mod / 100 med / 100 mad / 100 easy",
+            "comments": []
+          },
+          {
+            "id": "4107451734",
+            "date": "2026-12-18",
+            "title": "Open Water - Kite Beach",
+            "sport": "Swim",
+            "duration_hours": null,
+            "tss_planned": null,
+            "tss_actual": null,
+            "status": "planned",
+            "distance_km": null,
+            "description": "",
+            "comments": []
           }
         ]
       },
@@ -63426,10 +63587,11 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 78,
+      "compliance_pct": 75,
       "weekly_tss_trend": [
         815.59,
-        120.91
+        196.45999999999998,
+        0
       ]
     }
   },
@@ -64632,6 +64794,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-12T17:45:49.429Z"
+    "checked_at": "2026-12-13T17:03:57.747Z"
   }
 }
