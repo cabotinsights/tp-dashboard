@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:03:34.896Z",
+  "generated_at": "2026-12-15T22:41:50.276Z",
   "as_of_date": "2026-12-15",
   "me": "stephen-bates",
   "athletes": {
@@ -61367,8 +61367,8 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 125.7,
-        "atl": 78.4,
+        "ctl": 126.7,
+        "atl": 83.9,
         "tsb": 52.3,
         "status": "Very Fresh (detraining risk)"
       },
@@ -61376,15 +61376,15 @@
         "start": "2026-12-14",
         "end": "2026-12-20",
         "sessions_planned": 7,
-        "sessions_completed": 2,
+        "sessions_completed": 3,
         "sessions_missed": 0,
-        "sessions_due_to_date": 2,
-        "sessions_still_to_come": 5,
+        "sessions_due_to_date": 3,
+        "sessions_still_to_come": 4,
         "sessions_planned_today": 2,
         "compliance_pct": 100,
         "on_pace": true,
-        "total_tss": 158.58,
-        "total_hours": 1.58,
+        "total_tss": 219.74,
+        "total_hours": 2.14,
         "by_sport": {
           "Bike": {
             "hours": 0,
@@ -61395,8 +61395,8 @@
             "tss": 82.52
           },
           "Swim": {
-            "hours": 0.59,
-            "tss": 76.06
+            "hours": 1.14,
+            "tss": 137.22
           },
           "Other": {
             "hours": 0,
@@ -61428,11 +61428,11 @@
             "date": "2026-12-15",
             "title": "16x 50m + 6x 100m",
             "sport": "Swim",
-            "duration_hours": 0.6666666666666666,
-            "tss": null,
+            "duration_hours": 0.5575472233030531,
+            "tss": 61.16,
             "tss_planned": 22.7,
             "distance_km": 1.8,
-            "_status": "upcoming"
+            "_status": "done"
           },
           {
             "date": "2026-12-16",
@@ -61656,19 +61656,19 @@
           "duration_hours": 0.9961361289024353,
           "distance_km": 10.54,
           "tss": 82.52
+        },
+        {
+          "date": "2026-12-15",
+          "title": "16x 50m + 6x 100m",
+          "sport": "Swim",
+          "duration_hours": 0.5575472233030531,
+          "distance_km": 1.8,
+          "tss": 61.16
         }
       ],
       "missed_sessions": [],
       "planned_sessions": [],
       "upcoming_sessions": [
-        {
-          "date": "2026-12-15",
-          "title": "16x 50m + 6x 100m",
-          "sport": "Swim",
-          "duration_hours": 0.6666666666666666,
-          "distance_km": 1.8,
-          "tss_planned": 22.7
-        },
         {
           "date": "2026-12-16",
           "title": "Easy riding 90min | HR",
@@ -62496,8 +62496,8 @@
         },
         {
           "date": "2026-12-15",
-          "ctl": 125.7,
-          "atl": 78.4,
+          "ctl": 126.7,
+          "atl": 83.9,
           "tsb": 52.3
         }
       ],
@@ -62510,9 +62510,9 @@
         },
         {
           "week_start": "2026-12-14",
-          "tss": 159,
-          "hours": 1.58,
-          "ctl_end": 125.7
+          "tss": 220,
+          "hours": 2.14,
+          "ctl_end": 126.7
         }
       ],
       "recovery": [
@@ -63113,10 +63113,10 @@
             "date": "2026-12-15",
             "title": "16x 50m + 6x 100m",
             "sport": "Swim",
-            "duration_hours": 0.6666666666666666,
+            "duration_hours": 0.5575472233030531,
             "tss_planned": 22.7,
-            "tss_actual": null,
-            "status": "planned",
+            "tss_actual": 61.16,
+            "status": "completed",
             "distance_km": 1.8,
             "description": "200 warm up\n8x 50 rest 20's (35 easy / 15 fast)\n8x 50 rest 15's (25 easy / 25 fast)\n100 easy\n2x 100 easy, rest 10's pb\n4x 100 mod, rest 10's pb\n100 cool down",
             "comments": []
@@ -63190,7 +63190,7 @@
       "compliance_pct": 100,
       "weekly_tss_trend": [
         196.45999999999998,
-        158.57999999999998
+        219.73999999999998
       ]
     }
   },
@@ -64393,6 +64393,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-15T08:03:34.906Z"
+    "checked_at": "2026-12-15T22:41:50.291Z"
   }
 }
