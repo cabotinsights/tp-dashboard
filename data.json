@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:37:15.478Z",
-  "as_of_date": "2026-12-14",
+  "generated_at": "2026-12-15T07:54:54.322Z",
+  "as_of_date": "2026-12-15",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,32 +61367,32 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 126.2,
-        "atl": 73.9,
-        "tsb": 53.9,
+        "ctl": 125.7,
+        "atl": 78.4,
+        "tsb": 52.3,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-14",
         "end": "2026-12-20",
         "sessions_planned": 7,
-        "sessions_completed": 1,
+        "sessions_completed": 2,
         "sessions_missed": 0,
-        "sessions_due_to_date": 1,
-        "sessions_still_to_come": 6,
-        "sessions_planned_today": 1,
+        "sessions_due_to_date": 2,
+        "sessions_still_to_come": 5,
+        "sessions_planned_today": 2,
         "compliance_pct": 100,
         "on_pace": true,
-        "total_tss": 76.06,
-        "total_hours": 0.59,
+        "total_tss": 158.58,
+        "total_hours": 1.58,
         "by_sport": {
           "Bike": {
             "hours": 0,
             "tss": 0
           },
           "Run": {
-            "hours": 0,
-            "tss": 0
+            "hours": 1,
+            "tss": 82.52
           },
           "Swim": {
             "hours": 0.59,
@@ -61418,11 +61418,11 @@
             "date": "2026-12-15",
             "title": "Endurance & Base: Zone 2 with Flat Strides (All Levels)",
             "sport": "Run",
-            "duration_hours": 1,
-            "tss": null,
+            "duration_hours": 0.9961361289024353,
+            "tss": 82.52,
             "tss_planned": 41.22,
-            "distance_km": 11.15,
-            "_status": "upcoming"
+            "distance_km": 10.54,
+            "_status": "done"
           },
           {
             "date": "2026-12-15",
@@ -61648,19 +61648,19 @@
           "duration_hours": 0.5855388890372383,
           "distance_km": 2,
           "tss": 76.06
+        },
+        {
+          "date": "2026-12-15",
+          "title": "Endurance & Base: Zone 2 with Flat Strides (All Levels)",
+          "sport": "Run",
+          "duration_hours": 0.9961361289024353,
+          "distance_km": 10.54,
+          "tss": 82.52
         }
       ],
       "missed_sessions": [],
       "planned_sessions": [],
       "upcoming_sessions": [
-        {
-          "date": "2026-12-15",
-          "title": "Endurance & Base: Zone 2 with Flat Strides (All Levels)",
-          "sport": "Run",
-          "duration_hours": 1,
-          "distance_km": 11.15,
-          "tss_planned": 41.22
-        },
         {
           "date": "2026-12-15",
           "title": "16x 50m + 6x 100m",
@@ -61709,7 +61709,7 @@
         "type": "RunningRoad",
         "priority": "C",
         "race_type_duration": "RunUnderOneHour",
-        "days_out": 18
+        "days_out": 17
       },
       "focus_event": {
         "id": 41736224,
@@ -61718,7 +61718,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 54
+        "days_out": 53
       },
       "peaks": {
         "bike_20min_power": {
@@ -61974,12 +61974,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-21",
-          "ctl": 92.5,
-          "atl": 53.9,
-          "tsb": 31.8
-        },
         {
           "date": "2026-09-22",
           "ctl": 91.6,
@@ -62483,6 +62477,12 @@
           "ctl": 126.2,
           "atl": 73.9,
           "tsb": 53.9
+        },
+        {
+          "date": "2026-12-15",
+          "ctl": 125.7,
+          "atl": 78.4,
+          "tsb": 52.3
         }
       ],
       "weekly_trend": [
@@ -62494,22 +62494,12 @@
         },
         {
           "week_start": "2026-12-14",
-          "tss": 76,
-          "hours": 0.59,
-          "ctl_end": 126.2
+          "tss": 159,
+          "hours": 1.58,
+          "ctl_end": 125.7
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-14",
-          "sleep_hours": 7.9,
-          "deep": 1.25,
-          "light": 5.31,
-          "rem": 0.68,
-          "awake": 0.66000015,
-          "hrv": 66,
-          "resting_hr": 53
-        },
         {
           "date": "2026-11-15",
           "sleep_hours": 6.18,
@@ -62809,6 +62799,16 @@
           "awake": 0.98,
           "hrv": 36,
           "resting_hr": 51
+        },
+        {
+          "date": "2026-12-15",
+          "sleep_hours": 7.43,
+          "deep": 1.03,
+          "light": 4.36,
+          "rem": 0.86,
+          "awake": 1.1799995,
+          "hrv": 53,
+          "resting_hr": 51
         }
       ],
       "flags": [],
@@ -63076,11 +63076,11 @@
             "date": "2026-12-15",
             "title": "Endurance & Base: Zone 2 with Flat Strides (All Levels)",
             "sport": "Run",
-            "duration_hours": 1,
+            "duration_hours": 0.9961361289024353,
             "tss_planned": 41.22,
-            "tss_actual": null,
-            "status": "planned",
-            "distance_km": 11.15,
+            "tss_actual": 82.52,
+            "status": "completed",
+            "distance_km": 10.54,
             "description": "SESSION:\n60-120M run aiming to keep heart rate between 75-85% threshold HR for most of the run.\n\nAt a convenient point, include 5x 30-second strides, taking the first 10-seconds to gradually build up your speed until you're running at an 8/10 intensity. Hold this intensity for 10-seconds, and then decelerate for another 10 seconds. The heart rate targets are just illustrative. You won't see a marked change in heart rate from these efforts, since they are very short. Take at least 2-mins to recover at a slow jog or walk between each stride.\n\nWhen running at 8/10, focus on keeping a high stride rate, driving your elbows backwards, and landing below your centre of mass (not over-striding) and keeping your pelvis in a tall neutral position. You should have shoulders relaxed. We're not looking for a max sprint, since your running form will be quite different when sprinting, compared to the form you use when racing. We're looking for a fast, but endurance-based running style.\n\nTERRAIN: The strides should be done on a flat section of road or smooth trail. The remainder of the run can be done on any route that allows you to keep your heart rate controlled.\n\nPURPOSE:\nThis session is intended to (i) develop endurance and all-round aerobic fitness through Zone 2 running and (ii) work on leg speed, running form and running economy when running on flat terrain through the addition of strides.",
             "comments": []
           },
@@ -63166,7 +63166,7 @@
       "compliance_pct": 100,
       "weekly_tss_trend": [
         196.45999999999998,
-        76.06
+        158.57999999999998
       ]
     }
   },
@@ -64369,6 +64369,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-14T18:37:15.493Z"
+    "checked_at": "2026-12-15T07:54:54.332Z"
   }
 }
