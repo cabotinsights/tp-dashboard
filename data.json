@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:02:29.777Z",
+  "generated_at": "2026-12-15T08:03:34.896Z",
   "as_of_date": "2026-12-15",
   "me": "stephen-bates",
   "athletes": {
@@ -61937,6 +61937,22 @@
           "run_dist": "18km",
           "total": "4:21:56",
           "pb": false
+        },
+        {
+          "name": "Ironman Oman",
+          "date": "2026-12-05",
+          "type": "IM",
+          "swim": null,
+          "swim_dist": null,
+          "bike": "5:19:44",
+          "bike_dist": "180km",
+          "t2": "4:09",
+          "run": "3:44:36",
+          "run_dist": "42.2km",
+          "total": "9:08:27",
+          "pb": false,
+          "placing": "21st of 88 M30-34 · 147th of 780 men · 158th of 910 overall",
+          "note": "Swim cancelled. Bike-run only. Preliminary results."
         }
       ],
       "alltime_stats": [
@@ -62813,7 +62829,15 @@
       ],
       "flags": [],
       "id": "stephen-bates",
-      "key_races": [],
+      "key_races": [
+        {
+          "name": "Edinburgh Marathon",
+          "date": "2027-05-30",
+          "event_type": "RunningRoad",
+          "priority": "B",
+          "days_out": 166
+        }
+      ],
       "strava_totals": {
         "as_of": "2026-11-18",
         "source": "Strava",
@@ -64369,6 +64393,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-15T08:02:29.787Z"
+    "checked_at": "2026-12-15T08:03:34.906Z"
   }
 }
