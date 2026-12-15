@@ -508,7 +508,7 @@
                         </div>
                       </div>
                       <div class="race-splits">
-                        <div class="race-split">
+                        <div class="race-split" x-show="race.swim">
                           <span class="race-split-icon" x-text="race.type === 'Duathlon' ? '&#127939;' : '&#127946;'"></span>
                           <span class="race-split-label" x-text="race.type === 'Duathlon' ? 'Run 1' : 'Swim'"></span>
                           <span class="race-split-dist" x-text="race.swim_dist"></span>
@@ -531,6 +531,7 @@
                         <span x-show="race.t1">T1 <strong x-text="race.t1"></strong></span>
                         <span x-show="race.t2">T2 <strong x-text="race.t2"></strong></span>
                       </div>
+                      <div class="race-placing" x-show="race.placing" x-text="race.placing"></div>
                       <div class="race-note" x-show="race.note" x-text="race.note"></div>
                     </div>
                   </template>

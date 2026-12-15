@@ -1152,6 +1152,13 @@ body {
   color: #EF4444;
 }
 
+.race-placing {
+  font-size: 11px;
+  color: rgba(241, 245, 249, 0.6);
+  margin-top: 8px;
+  text-align: center;
+}
+
 .race-note {
   font-size: 11px;
   color: rgba(241, 245, 249, 0.35);
