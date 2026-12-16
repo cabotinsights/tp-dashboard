@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T22:41:50.276Z",
-  "as_of_date": "2026-12-15",
+  "generated_at": "2026-12-16T13:58:46.805Z",
+  "as_of_date": "2026-12-16",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,28 +61367,28 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 126.7,
-        "atl": 83.9,
-        "tsb": 52.3,
+        "ctl": 125,
+        "atl": 80.3,
+        "tsb": 42.8,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-14",
         "end": "2026-12-20",
         "sessions_planned": 7,
-        "sessions_completed": 3,
+        "sessions_completed": 4,
         "sessions_missed": 0,
-        "sessions_due_to_date": 3,
-        "sessions_still_to_come": 4,
-        "sessions_planned_today": 2,
+        "sessions_due_to_date": 4,
+        "sessions_still_to_come": 3,
+        "sessions_planned_today": 1,
         "compliance_pct": 100,
         "on_pace": true,
-        "total_tss": 219.74,
-        "total_hours": 2.14,
+        "total_tss": 278.24,
+        "total_hours": 3.64,
         "by_sport": {
           "Bike": {
-            "hours": 0,
-            "tss": 0
+            "hours": 1.5,
+            "tss": 58.5
           },
           "Run": {
             "hours": 1,
@@ -61439,10 +61439,10 @@
             "title": "Easy riding 90min | HR",
             "sport": "Bike",
             "duration_hours": 1.5,
-            "tss": null,
+            "tss": 58.5,
             "tss_planned": 59.99,
-            "distance_km": null,
-            "_status": "upcoming"
+            "distance_km": 51.04,
+            "_status": "done"
           },
           {
             "date": "2026-12-17",
@@ -61664,19 +61664,19 @@
           "duration_hours": 0.5575472233030531,
           "distance_km": 1.8,
           "tss": 61.16
-        }
-      ],
-      "missed_sessions": [],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+        },
         {
           "date": "2026-12-16",
           "title": "Easy riding 90min | HR",
           "sport": "Bike",
           "duration_hours": 1.5,
-          "distance_km": null,
-          "tss_planned": 59.99
-        },
+          "distance_km": 51.04,
+          "tss": 58.5
+        }
+      ],
+      "missed_sessions": [],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
           "date": "2026-12-17",
           "title": "40min Easy | Pace",
@@ -61709,7 +61709,7 @@
         "type": "RunningRoad",
         "priority": "C",
         "race_type_duration": "RunUnderOneHour",
-        "days_out": 17
+        "days_out": 16
       },
       "focus_event": {
         "id": 41736224,
@@ -61718,7 +61718,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 53
+        "days_out": 52
       },
       "peaks": {
         "bike_20min_power": {
@@ -61990,12 +61990,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-22",
-          "ctl": 91.6,
-          "atl": 54.6,
-          "tsb": 38.5
-        },
         {
           "date": "2026-09-23",
           "ctl": 91.2,
@@ -62499,6 +62493,12 @@
           "ctl": 126.7,
           "atl": 83.9,
           "tsb": 52.3
+        },
+        {
+          "date": "2026-12-16",
+          "ctl": 125,
+          "atl": 80.3,
+          "tsb": 42.8
         }
       ],
       "weekly_trend": [
@@ -62510,22 +62510,12 @@
         },
         {
           "week_start": "2026-12-14",
-          "tss": 220,
-          "hours": 2.14,
-          "ctl_end": 126.7
+          "tss": 278,
+          "hours": 3.64,
+          "ctl_end": 125
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-15",
-          "sleep_hours": 6.18,
-          "deep": 0.95,
-          "light": 3.75,
-          "rem": 1.35,
-          "awake": 0.13,
-          "hrv": 56,
-          "resting_hr": 56
-        },
         {
           "date": "2026-11-16",
           "sleep_hours": 9.77,
@@ -62825,6 +62815,16 @@
           "awake": 1.1799995,
           "hrv": 53,
           "resting_hr": 51
+        },
+        {
+          "date": "2026-12-16",
+          "sleep_hours": 6.93,
+          "deep": 1.83,
+          "light": 3.38,
+          "rem": 1.53,
+          "awake": 0.18999982,
+          "hrv": 49,
+          "resting_hr": 56
         }
       ],
       "flags": [],
@@ -62835,7 +62835,7 @@
           "date": "2027-05-30",
           "event_type": "RunningRoad",
           "priority": "B",
-          "days_out": 166
+          "days_out": 165
         }
       ],
       "strava_totals": {
@@ -63128,9 +63128,9 @@
             "sport": "Bike",
             "duration_hours": 1.5,
             "tss_planned": 59.99,
-            "tss_actual": null,
-            "status": "planned",
-            "distance_km": null,
+            "tss_actual": 58.5,
+            "status": "completed",
+            "distance_km": 51.04,
             "description": "Please follow the workout details, with prescribed zones (and power targets if required) outlined below.\n\nNice and easy - conversational pace",
             "comments": []
           },
@@ -63181,8 +63181,8 @@
           "date": "2026-10-30"
         },
         "longest_ride": {
-          "value": 22,
-          "date": "2026-12-12"
+          "value": 51,
+          "date": "2026-12-16"
         }
       },
       "flag_history": [],
@@ -63190,7 +63190,7 @@
       "compliance_pct": 100,
       "weekly_tss_trend": [
         196.45999999999998,
-        219.73999999999998
+        278.24
       ]
     }
   },
@@ -64393,6 +64393,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-15T22:41:50.291Z"
+    "checked_at": "2026-12-16T13:58:46.819Z"
   }
 }
