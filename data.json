@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:19:02.464Z",
-  "as_of_date": "2026-12-17",
+  "generated_at": "2026-12-18T09:11:39.954Z",
+  "as_of_date": "2026-12-18",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,32 +61367,32 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 123,
-        "atl": 74.4,
-        "tsb": 44.8,
+        "ctl": 120.6,
+        "atl": 66.7,
+        "tsb": 45.7,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-14",
         "end": "2026-12-20",
         "sessions_planned": 7,
-        "sessions_completed": 4,
-        "sessions_missed": 0,
-        "sessions_due_to_date": 4,
-        "sessions_still_to_come": 3,
-        "sessions_planned_today": 2,
-        "compliance_pct": 100,
-        "on_pace": true,
-        "total_tss": 278.24,
-        "total_hours": 3.64,
+        "sessions_completed": 5,
+        "sessions_missed": 1,
+        "sessions_due_to_date": 6,
+        "sessions_still_to_come": 1,
+        "sessions_planned_today": 1,
+        "compliance_pct": 83,
+        "on_pace": false,
+        "total_tss": 341.63,
+        "total_hours": 4.31,
         "by_sport": {
           "Bike": {
             "hours": 1.5,
             "tss": 58.5
           },
           "Run": {
-            "hours": 1,
-            "tss": 82.52
+            "hours": 1.66,
+            "tss": 145.91
           },
           "Swim": {
             "hours": 1.14,
@@ -61448,11 +61448,11 @@
             "date": "2026-12-17",
             "title": "40min Easy | Pace",
             "sport": "Run",
-            "duration_hours": 0.6666666666666666,
-            "tss": null,
+            "duration_hours": 0.6681138873100281,
+            "tss": 63.39,
             "tss_planned": 38.96,
-            "distance_km": 7.07,
-            "_status": "upcoming"
+            "distance_km": 7.52,
+            "_status": "done"
           },
           {
             "date": "2026-12-17",
@@ -61462,7 +61462,7 @@
             "tss": null,
             "tss_planned": null,
             "distance_km": 2.2,
-            "_status": "upcoming"
+            "_status": "missed"
           },
           {
             "date": "2026-12-18",
@@ -61672,19 +61672,17 @@
           "duration_hours": 1.5,
           "distance_km": 51.04,
           "tss": 58.5
-        }
-      ],
-      "missed_sessions": [],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+        },
         {
           "date": "2026-12-17",
           "title": "40min Easy | Pace",
           "sport": "Run",
-          "duration_hours": 0.6666666666666666,
-          "distance_km": 7.07,
-          "tss_planned": 38.96
-        },
+          "duration_hours": 0.6681138873100281,
+          "distance_km": 7.52,
+          "tss": 63.39
+        }
+      ],
+      "missed_sessions": [
         {
           "date": "2026-12-17",
           "title": "Technical ee | 50 Intervals Pull | Endurance",
@@ -61692,7 +61690,10 @@
           "duration_hours": null,
           "distance_km": 2.2,
           "tss_planned": null
-        },
+        }
+      ],
+      "planned_sessions": [],
+      "upcoming_sessions": [
         {
           "date": "2026-12-18",
           "title": "Open Water - Kite Beach",
@@ -61709,7 +61710,7 @@
         "type": "RunningRoad",
         "priority": "C",
         "race_type_duration": "RunUnderOneHour",
-        "days_out": 15
+        "days_out": 14
       },
       "focus_event": {
         "id": 41736224,
@@ -61718,7 +61719,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 51
+        "days_out": 50
       },
       "peaks": {
         "bike_20min_power": {
@@ -61990,12 +61991,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-24",
-          "ctl": 92,
-          "atl": 67.1,
-          "tsb": 34
-        },
         {
           "date": "2026-09-25",
           "ctl": 93.1,
@@ -62496,9 +62491,15 @@
         },
         {
           "date": "2026-12-17",
-          "ctl": 123,
-          "atl": 74.4,
+          "ctl": 123.6,
+          "atl": 77.8,
           "tsb": 44.8
+        },
+        {
+          "date": "2026-12-18",
+          "ctl": 120.6,
+          "atl": 66.7,
+          "tsb": 45.7
         }
       ],
       "weekly_trend": [
@@ -62510,22 +62511,12 @@
         },
         {
           "week_start": "2026-12-14",
-          "tss": 278,
-          "hours": 3.64,
-          "ctl_end": 123
+          "tss": 342,
+          "hours": 4.31,
+          "ctl_end": 120.6
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-17",
-          "sleep_hours": 8.48,
-          "deep": 0.86,
-          "light": 5.2,
-          "rem": 2.18,
-          "awake": 0.23999953,
-          "hrv": 70,
-          "resting_hr": 51
-        },
         {
           "date": "2026-11-18",
           "sleep_hours": 6.73,
@@ -62825,6 +62816,16 @@
           "awake": 1.78,
           "hrv": 77,
           "resting_hr": 53
+        },
+        {
+          "date": "2026-12-18",
+          "sleep_hours": 11,
+          "deep": 1.7,
+          "light": 5.75,
+          "rem": 3.21,
+          "awake": 0.34000015,
+          "hrv": 60,
+          "resting_hr": 53
         }
       ],
       "flags": [],
@@ -62835,7 +62836,7 @@
           "date": "2027-05-30",
           "event_type": "RunningRoad",
           "priority": "B",
-          "days_out": 164
+          "days_out": 163
         }
       ],
       "strava_totals": {
@@ -63139,11 +63140,11 @@
             "date": "2026-12-17",
             "title": "40min Easy | Pace",
             "sport": "Run",
-            "duration_hours": 0.6666666666666666,
+            "duration_hours": 0.6681138873100281,
             "tss_planned": 38.96,
-            "tss_actual": null,
-            "status": "planned",
-            "distance_km": 7.07,
+            "tss_actual": 63.39,
+            "status": "completed",
+            "distance_km": 7.52,
             "description": "Just nice and easy, getting into a nice rhythm.",
             "comments": []
           },
@@ -63187,10 +63188,10 @@
       },
       "flag_history": [],
       "status": "on_track",
-      "compliance_pct": 100,
+      "compliance_pct": 83,
       "weekly_tss_trend": [
         196.45999999999998,
-        278.24
+        341.63
       ]
     }
   },
@@ -64393,6 +64394,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-17T09:19:02.475Z"
+    "checked_at": "2026-12-18T09:11:39.969Z"
   }
 }
