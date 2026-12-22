@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T10:08:40.020Z",
-  "as_of_date": "2026-12-21",
+  "generated_at": "2026-12-22T09:52:39.065Z",
+  "as_of_date": "2026-12-22",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,24 +61367,24 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 112.2,
-        "atl": 42,
-        "tsb": 65.9,
+        "ctl": 113.5,
+        "atl": 58.2,
+        "tsb": 59,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-21",
         "end": "2026-12-27",
-        "sessions_planned": 3,
-        "sessions_completed": 0,
+        "sessions_planned": 4,
+        "sessions_completed": 1,
         "sessions_missed": 0,
-        "sessions_due_to_date": 0,
+        "sessions_due_to_date": 1,
         "sessions_still_to_come": 3,
-        "sessions_planned_today": 0,
+        "sessions_planned_today": 1,
         "compliance_pct": 100,
         "on_pace": true,
-        "total_tss": 0,
-        "total_hours": 0,
+        "total_tss": 94.29,
+        "total_hours": 1.68,
         "by_sport": {
           "Bike": {
             "hours": 0,
@@ -61399,11 +61399,21 @@
             "tss": 0
           },
           "Other": {
-            "hours": 0,
-            "tss": 0
+            "hours": 1.68,
+            "tss": 94.29
           }
         },
         "sessions": [
+          {
+            "date": "2026-12-21",
+            "title": "Other",
+            "sport": "Other",
+            "duration_hours": 1.6779582500457764,
+            "tss": 94.29,
+            "tss_planned": null,
+            "distance_km": null,
+            "_status": "done"
+          },
           {
             "date": "2026-12-22",
             "title": "Lactate Clearance: 1M On/1M Off (Level 1)",
@@ -61540,7 +61550,16 @@
           }
         ]
       },
-      "completed_sessions": [],
+      "completed_sessions": [
+        {
+          "date": "2026-12-21",
+          "title": "Other",
+          "sport": "Other",
+          "duration_hours": 1.6779582500457764,
+          "distance_km": null,
+          "tss": 94.29
+        }
+      ],
       "missed_sessions": [],
       "planned_sessions": [],
       "upcoming_sessions": [
@@ -61576,7 +61595,7 @@
         "type": "RunningRoad",
         "priority": "C",
         "race_type_duration": "RunUnderOneHour",
-        "days_out": 11
+        "days_out": 10
       },
       "focus_event": {
         "id": 41736224,
@@ -61585,7 +61604,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 47
+        "days_out": 46
       },
       "peaks": {
         "bike_20min_power": {
@@ -61857,12 +61876,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-09-28",
-          "ctl": 96.1,
-          "atl": 97.8,
-          "tsb": -2.8
-        },
         {
           "date": "2026-09-29",
           "ctl": 95.2,
@@ -62363,9 +62376,15 @@
         },
         {
           "date": "2026-12-21",
-          "ctl": 112.2,
-          "atl": 42,
+          "ctl": 114.5,
+          "atl": 55.5,
           "tsb": 65.9
+        },
+        {
+          "date": "2026-12-22",
+          "ctl": 113.5,
+          "atl": 58.2,
+          "tsb": 59
         }
       ],
       "weekly_trend": [
@@ -62377,9 +62396,9 @@
         },
         {
           "week_start": "2026-12-21",
-          "tss": 0,
-          "hours": 0,
-          "ctl_end": 112.2
+          "tss": 94,
+          "hours": 1.68,
+          "ctl_end": 113.5
         },
         {
           "week_start": "2026-12-28",
@@ -62389,16 +62408,6 @@
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-21",
-          "sleep_hours": 5.68,
-          "deep": 1.2,
-          "light": 2.61,
-          "rem": 1.3,
-          "awake": 0.5699997,
-          "hrv": 69,
-          "resting_hr": 51
-        },
         {
           "date": "2026-11-22",
           "sleep_hours": 6.12,
@@ -62698,7 +62707,7 @@
           "date": "2027-05-30",
           "event_type": "RunningRoad",
           "priority": "B",
-          "days_out": 160
+          "days_out": 159
         }
       ],
       "strava_totals": {
@@ -62868,6 +62877,19 @@
         ],
         "2026-12-21": [
           {
+            "id": "4122580661",
+            "date": "2026-12-21",
+            "title": "Other",
+            "sport": null,
+            "duration_hours": 1.6779582500457764,
+            "tss_planned": null,
+            "tss_actual": 94.29,
+            "status": "completed",
+            "distance_km": null,
+            "description": "",
+            "comments": []
+          },
+          {
             "id": "4121189684",
             "date": "2026-12-22",
             "title": "Lactate Clearance: 1M On/1M Off (Level 1)",
@@ -62964,7 +62986,7 @@
       "compliance_pct": 100,
       "weekly_tss_trend": [
         341.63,
-        0,
+        94.29,
         0
       ]
     }
@@ -64168,6 +64190,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-21T10:08:40.032Z"
+    "checked_at": "2026-12-22T09:52:39.077Z"
   }
 }
