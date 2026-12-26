@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T09:55:43.545Z",
-  "as_of_date": "2026-12-25",
+  "generated_at": "2026-12-26T09:28:12.065Z",
+  "as_of_date": "2026-12-26",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,9 +61367,9 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 107.7,
-        "atl": 45.7,
-        "tsb": 56.9,
+        "ctl": 107.4,
+        "atl": 52.8,
+        "tsb": 61.9,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
@@ -61380,7 +61380,7 @@
         "sessions_missed": 0,
         "sessions_due_to_date": 3,
         "sessions_still_to_come": 2,
-        "sessions_planned_today": 0,
+        "sessions_planned_today": 1,
         "compliance_pct": 100,
         "on_pace": true,
         "total_tss": 262.63,
@@ -61613,7 +61613,7 @@
         "type": "RunningRoad",
         "priority": "C",
         "race_type_duration": "RunUnderOneHour",
-        "days_out": 7
+        "days_out": 6
       },
       "focus_event": {
         "id": 41736224,
@@ -61622,7 +61622,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 43
+        "days_out": 42
       },
       "peaks": {
         "bike_20min_power": {
@@ -61894,12 +61894,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-10-02",
-          "ctl": 94.1,
-          "atl": 85.8,
-          "tsb": 4.1
-        },
         {
           "date": "2026-10-03",
           "ctl": 95.7,
@@ -62403,6 +62397,12 @@
           "ctl": 107.7,
           "atl": 45.7,
           "tsb": 56.9
+        },
+        {
+          "date": "2026-12-26",
+          "ctl": 107.4,
+          "atl": 52.8,
+          "tsb": 61.9
         }
       ],
       "weekly_trend": [
@@ -62416,7 +62416,7 @@
           "week_start": "2026-12-21",
           "tss": 263,
           "hours": 3.22,
-          "ctl_end": 107.7
+          "ctl_end": 107.4
         },
         {
           "week_start": "2026-12-28",
@@ -62426,16 +62426,6 @@
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-25",
-          "sleep_hours": 5.9,
-          "deep": 1.15,
-          "light": 3.8,
-          "rem": 0.65,
-          "awake": 0.30000007,
-          "hrv": 73,
-          "resting_hr": 51
-        },
         {
           "date": "2026-11-26",
           "sleep_hours": 7.5,
@@ -62715,7 +62705,7 @@
           "date": "2027-05-30",
           "event_type": "RunningRoad",
           "priority": "B",
-          "days_out": 156
+          "days_out": 155
         }
       ],
       "strava_totals": {
@@ -64198,6 +64188,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-25T09:55:43.554Z"
+    "checked_at": "2026-12-26T09:28:12.081Z"
   }
 }
