@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T09:28:12.065Z",
-  "as_of_date": "2026-12-26",
+  "generated_at": "2026-12-27T09:51:48.558Z",
+  "as_of_date": "2026-12-27",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,32 +61367,32 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 107.4,
-        "atl": 52.8,
-        "tsb": 61.9,
+        "ctl": 107.1,
+        "atl": 58.1,
+        "tsb": 49.1,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
         "start": "2026-12-21",
         "end": "2026-12-27",
         "sessions_planned": 5,
-        "sessions_completed": 3,
+        "sessions_completed": 4,
         "sessions_missed": 0,
-        "sessions_due_to_date": 3,
-        "sessions_still_to_come": 2,
+        "sessions_due_to_date": 4,
+        "sessions_still_to_come": 1,
         "sessions_planned_today": 1,
         "compliance_pct": 100,
         "on_pace": true,
-        "total_tss": 262.63,
-        "total_hours": 3.22,
+        "total_tss": 404.27,
+        "total_hours": 4.47,
         "by_sport": {
           "Bike": {
             "hours": 0,
             "tss": 0
           },
           "Run": {
-            "hours": 1.54,
-            "tss": 168.34
+            "hours": 2.79,
+            "tss": 309.98
           },
           "Swim": {
             "hours": 0,
@@ -61438,11 +61438,11 @@
             "date": "2026-12-26",
             "title": "Run | 1h35min Easy + 6x 10s strides | HR",
             "sport": "Run",
-            "duration_hours": 1.5833333333333333,
-            "tss": null,
+            "duration_hours": 1.2501027584075928,
+            "tss": 141.64,
             "tss_planned": 94.98,
-            "distance_km": 19.74,
-            "_status": "upcoming"
+            "distance_km": 15.3,
+            "_status": "done"
           },
           {
             "date": "2026-12-27",
@@ -61584,19 +61584,19 @@
           "duration_hours": 0.4378611147403717,
           "distance_km": 5.06,
           "tss": 43.06
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Run | 1h35min Easy + 6x 10s strides | HR",
+          "sport": "Run",
+          "duration_hours": 1.2501027584075928,
+          "distance_km": 15.3,
+          "tss": 141.64
         }
       ],
       "missed_sessions": [],
       "planned_sessions": [],
       "upcoming_sessions": [
-        {
-          "date": "2026-12-26",
-          "title": "Run | 1h35min Easy + 6x 10s strides | HR",
-          "sport": "Run",
-          "duration_hours": 1.5833333333333333,
-          "distance_km": 19.74,
-          "tss_planned": 94.98
-        },
         {
           "date": "2026-12-27",
           "title": "56-60min Easy",
@@ -61613,7 +61613,7 @@
         "type": "RunningRoad",
         "priority": "C",
         "race_type_duration": "RunUnderOneHour",
-        "days_out": 6
+        "days_out": 5
       },
       "focus_event": {
         "id": 41736224,
@@ -61622,7 +61622,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 42
+        "days_out": 41
       },
       "peaks": {
         "bike_20min_power": {
@@ -61894,12 +61894,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-10-03",
-          "ctl": 95.7,
-          "atl": 96.6,
-          "tsb": 8.3
-        },
         {
           "date": "2026-10-04",
           "ctl": 95,
@@ -62400,9 +62394,15 @@
         },
         {
           "date": "2026-12-26",
-          "ctl": 107.4,
-          "atl": 52.8,
+          "ctl": 108.5,
+          "atl": 59.4,
           "tsb": 61.9
+        },
+        {
+          "date": "2026-12-27",
+          "ctl": 107.1,
+          "atl": 58.1,
+          "tsb": 49.1
         }
       ],
       "weekly_trend": [
@@ -62414,28 +62414,18 @@
         },
         {
           "week_start": "2026-12-21",
-          "tss": 263,
-          "hours": 3.22,
-          "ctl_end": 107.4
+          "tss": 404,
+          "hours": 4.47,
+          "ctl_end": 107.1
         },
         {
           "week_start": "2026-12-28",
           "tss": 0,
           "hours": 0,
-          "ctl_end": null
+          "ctl_end": 107.1
         }
       ],
       "recovery": [
-        {
-          "date": "2026-11-26",
-          "sleep_hours": 7.5,
-          "deep": 0.86,
-          "light": 4.68,
-          "rem": 1.4,
-          "awake": 0.56000006,
-          "hrv": 75,
-          "resting_hr": 49
-        },
         {
           "date": "2026-11-27",
           "sleep_hours": 6.98,
@@ -62695,6 +62685,16 @@
           "awake": 0.31000018,
           "hrv": 59,
           "resting_hr": 51
+        },
+        {
+          "date": "2026-12-25",
+          "sleep_hours": 7.13,
+          "deep": 0.81,
+          "light": 3.86,
+          "rem": 1.85,
+          "awake": 0.61000025,
+          "hrv": 52,
+          "resting_hr": 56
         }
       ],
       "flags": [],
@@ -62705,7 +62705,7 @@
           "date": "2027-05-30",
           "event_type": "RunningRoad",
           "priority": "B",
-          "days_out": 155
+          "days_out": 154
         }
       ],
       "strava_totals": {
@@ -62918,11 +62918,11 @@
             "date": "2026-12-26",
             "title": "Run | 1h35min Easy + 6x 10s strides | HR",
             "sport": "Run",
-            "duration_hours": 1.5833333333333333,
+            "duration_hours": 1.2501027584075928,
             "tss_planned": 94.98,
-            "tss_actual": null,
-            "status": "planned",
-            "distance_km": 19.74,
+            "tss_actual": 141.64,
+            "status": "completed",
+            "distance_km": 15.3,
             "description": "",
             "comments": []
           },
@@ -62984,7 +62984,7 @@
       "compliance_pct": 100,
       "weekly_tss_trend": [
         341.63,
-        262.63,
+        404.27,
         0
       ]
     }
@@ -64188,6 +64188,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-26T09:28:12.081Z"
+    "checked_at": "2026-12-27T09:51:48.569Z"
   }
 }
