@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:15:42.722Z",
-  "as_of_date": "2026-12-31",
+  "generated_at": "2027-01-01T10:44:15.692Z",
+  "as_of_date": "2027-01-01",
   "me": "stephen-bates",
   "athletes": {
     "648712": {
@@ -61367,9 +61367,9 @@
       "avatar_initials": "SB",
       "is_real": true,
       "current_fitness": {
-        "ctl": 97.8,
-        "atl": 34.9,
-        "tsb": 63.7,
+        "ctl": 94.7,
+        "atl": 26.2,
+        "tsb": 66.4,
         "status": "Very Fresh (detraining risk)"
       },
       "this_week": {
@@ -61377,10 +61377,10 @@
         "end": "2027-01-03",
         "sessions_planned": 2,
         "sessions_completed": 0,
-        "sessions_missed": 1,
-        "sessions_due_to_date": 1,
-        "sessions_still_to_come": 1,
-        "sessions_planned_today": 1,
+        "sessions_missed": 2,
+        "sessions_due_to_date": 2,
+        "sessions_still_to_come": 0,
+        "sessions_planned_today": 0,
         "compliance_pct": 0,
         "on_pace": false,
         "total_tss": 0,
@@ -61422,7 +61422,7 @@
             "tss": null,
             "tss_planned": 29.98,
             "distance_km": 6.32,
-            "_status": "upcoming"
+            "_status": "missed"
           }
         ]
       },
@@ -61519,10 +61519,7 @@
           "duration_hours": 1.0833333333333333,
           "distance_km": 13,
           "tss_planned": 82.14
-        }
-      ],
-      "planned_sessions": [],
-      "upcoming_sessions": [
+        },
         {
           "date": "2026-12-31",
           "title": "Run | 30min Easy + strides | HR",
@@ -61532,14 +61529,16 @@
           "tss_planned": 29.98
         }
       ],
+      "planned_sessions": [],
+      "upcoming_sessions": [],
       "next_event": {
-        "id": 41736220,
-        "name": "Dublin 5km",
-        "date": "2027-01-01",
-        "type": "RunningRoad",
-        "priority": "C",
-        "race_type_duration": "RunUnderOneHour",
-        "days_out": 1
+        "id": 41736224,
+        "name": "Muscat 70.3",
+        "date": "2027-02-06",
+        "type": "MultisportTriathlon",
+        "priority": "A",
+        "race_type_duration": "TriOverFourHours",
+        "days_out": 36
       },
       "focus_event": {
         "id": 41736224,
@@ -61548,7 +61547,7 @@
         "type": "MultisportTriathlon",
         "priority": "A",
         "race_type_duration": "TriOverFourHours",
-        "days_out": 37
+        "days_out": 36
       },
       "peaks": {
         "bike_20min_power": {
@@ -61820,12 +61819,6 @@
         }
       ],
       "fitness_history": [
-        {
-          "date": "2026-10-08",
-          "ctl": 92.6,
-          "atl": 84.9,
-          "tsb": 20.9
-        },
         {
           "date": "2026-10-09",
           "ctl": 93.3,
@@ -62326,9 +62319,15 @@
         },
         {
           "date": "2026-12-31",
-          "ctl": 97.8,
-          "atl": 34.9,
+          "ctl": 97.1,
+          "atl": 30.6,
           "tsb": 63.7
+        },
+        {
+          "date": "2027-01-01",
+          "ctl": 94.7,
+          "atl": 26.2,
+          "tsb": 66.4
         }
       ],
       "weekly_trend": [
@@ -62342,20 +62341,10 @@
           "week_start": "2026-12-28",
           "tss": 0,
           "hours": 0,
-          "ctl_end": 97.8
+          "ctl_end": 94.7
         }
       ],
       "recovery": [
-        {
-          "date": "2026-12-01",
-          "sleep_hours": 8.43,
-          "deep": 1.78,
-          "light": 4.45,
-          "rem": 2,
-          "awake": 0.20000076,
-          "hrv": 71,
-          "resting_hr": 48
-        },
         {
           "date": "2026-12-02",
           "sleep_hours": 7.53,
@@ -62605,7 +62594,7 @@
           "date": "2027-05-30",
           "event_type": "RunningRoad",
           "priority": "B",
-          "days_out": 150
+          "days_out": 149
         }
       ],
       "strava_totals": {
@@ -63991,6 +63980,6 @@
   "validation": {
     "warnings": [],
     "hard_error_count": 0,
-    "checked_at": "2026-12-31T10:15:42.731Z"
+    "checked_at": "2027-01-01T10:44:15.704Z"
   }
 }
